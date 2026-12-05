@@ -35,13 +35,13 @@ As of 2026-12-05:
 
 | Table | Rows |
 | --- | --: |
-| AI tools (`data/ai-tools.*`) | 2,581 |
+| AI tools (`data/ai-tools.*`) | 2,583 |
 | Tools with an Editor's Score | 1,789 |
 | Graveyard entries (`data/ai-graveyard.*`) | 452 |
 | Graveyard: shut down | 199 |
 | Graveyard: acquired | 253 |
 
-Pricing model across the catalogue: Paid 1,409, Freemium 832, Free Trial 204, Free 136.
+Pricing model across the catalogue: Paid 1,409, Freemium 835, Free Trial 203, Free 136.
 
 Graveyard entries by year of shutdown or acquisition: 2026: 193, 2025: 145, 2024: 70, 2023: 26.
 <!-- stats:end -->
