@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to https://tooldirectory.ai."
+type: dataset
+title: "AI Tools and AI Graveyard Dataset"
+authors:
+  - name: "ToolDirectory.ai"
+    website: "https://tooldirectory.ai"
+repository-code: "https://github.com/AI-Directory-Partners/ai-tools-dataset"
+url: "https://tooldirectory.ai"
+license: CC-BY-4.0
+keywords:
+  - AI tools
+  - AI startups
+  - acquisitions
+  - shutdowns
+  - dataset
