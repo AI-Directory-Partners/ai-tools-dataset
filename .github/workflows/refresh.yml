@@ -28,3 +28,18 @@ jobs:
           git add data README.md
           git commit -m "data: weekly refresh $(date -u +%Y-%m-%d)"
           git push
+      - name: Monthly release (Zenodo archives it and mints a version DOI)
+        # The first Monday run of each month publishes a release; Zenodo's
+        # webhook on this repo turns every release into a new DOI version.
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%d)" -gt 7 ]; then
+            echo "Not the first Monday of the month"
+            exit 0
+          fi
+          TAG="v$(date -u +%Y.%m.%d)"
+          gh release create "$TAG" --target main \
+            --title "AI Tools and AI Graveyard Dataset, $(date -u +%Y-%m-%d)" \
+            --notes "Monthly archived version. Licence CC BY 4.0; please credit and link https://tooldirectory.ai. Cite all versions: https://doi.org/10.5281/zenodo.24883887"

@@ -21,6 +21,8 @@ configs:
 
 # AI Tools and AI Graveyard Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24883887.svg)](https://doi.org/10.5281/zenodo.24883887)
+
 Two open tables from [ToolDirectory.ai](https://tooldirectory.ai), refreshed every week:
 
 - **`ai-tools`**: the live catalogue of AI tools: name, website, a one-line description, pricing model, categories and the tool's Editor's Score (1 to 5) where it has one.
@@ -95,7 +97,9 @@ For the graveyard, please link to [tooldirectory.ai/ai-graveyard](https://tooldi
 
 ## Cite this
 
-> ToolDirectory.ai. _AI Tools and AI Graveyard Dataset_. https://github.com/AI-Directory-Partners/ai-tools-dataset. Data from https://tooldirectory.ai.
+> ToolDirectory.AI. _AI Tools and AI Graveyard Dataset_. Zenodo. https://doi.org/10.5281/zenodo.24883887. Data from https://tooldirectory.ai.
+
+The DOI above always points to the latest archived version; each release also gets its own version DOI on Zenodo.
 
 A [`CITATION.cff`](CITATION.cff) file is included, so GitHub shows a "Cite this repository" button.
 

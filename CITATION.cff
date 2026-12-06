@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it and link to https://tooldirectory.ai."
 type: dataset
+doi: "10.5281/zenodo.24883887"
 title: "AI Tools and AI Graveyard Dataset"
 authors:
   - name: "ToolDirectory.AI"
