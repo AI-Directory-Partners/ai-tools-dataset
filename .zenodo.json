@@ -1,0 +1,14 @@
+{
+  "upload_type": "dataset",
+  "title": "AI Tools and AI Graveyard Dataset",
+  "creators": [{ "name": "ToolDirectory.AI" }],
+  "description": "<p>Two open tables from ToolDirectory.AI, refreshed weekly: <strong>ai-tools</strong>, the published catalogue of AI software tools with pricing model, categories and the Editor's Score, and <strong>ai-graveyard</strong>, AI tools that shut down or were acquired, with the date, the acquirer and what happened.</p><p>Listings are researched with AI tools and checked by ToolDirectory.AI editors against each vendor's own site. A tool enters the graveyard only when a shutdown or a closed acquisition is confirmed from the vendor, the acquirer or archived copies of the site. Field definitions are in the README.</p><p>Source and live versions: https://tooldirectory.ai and https://tooldirectory.ai/ai-graveyard</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["AI tools", "artificial intelligence", "AI startups", "acquisitions", "shutdowns", "software catalog", "dataset"],
+  "language": "eng",
+  "related_identifiers": [
+    { "identifier": "https://tooldirectory.ai", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://www.wikidata.org/wiki/Q142392325", "relation": "isIdenticalTo", "resource_type": "dataset" }
+  ]
+}

@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it and link to https://tooldirect
 type: dataset
 title: "AI Tools and AI Graveyard Dataset"
 authors:
-  - name: "ToolDirectory.ai"
+  - name: "ToolDirectory.AI"
     website: "https://tooldirectory.ai"
 repository-code: "https://github.com/AI-Directory-Partners/ai-tools-dataset"
 url: "https://tooldirectory.ai"
