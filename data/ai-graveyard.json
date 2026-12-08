@@ -3,8 +3,8 @@
   "sourceUrl": "https://tooldirectory.ai/feed/graveyard.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-05T21:52:07.568Z",
-  "count": 452,
+  "feedGeneratedAt": "2026-12-08T02:01:51.518Z",
+  "count": 457,
   "tools": [
     {
       "name": "3DFY.ai",
@@ -727,6 +727,20 @@
       "note": "Still operating. Amazon's acquisition of Bee, maker of an always-listening AI wearable bracelet and Apple Watch app, was announced on July 22, 2025 by co-founder Maria de Lourdes Zollo and confirmed by Amazon; terms were undisclosed. Bee still sells its wearable under the Bee name at bee.computer, now marked as an Amazon.com company."
     },
     {
+      "name": "BeeBee AI",
+      "url": "https://tooldirectory.ai/tools/beebee-ai-financial-insights",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2025-12-24",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "Finance & Trading"
+      ],
+      "note": "BeeBee AI was an AI research tool for investors that turned earnings call transcripts and financial reports of US-listed companies into summaries, Q&A and company rankings, sold on a subscription. In the second half of 2025 the company dropped it: beebee.ai still showed the earnings call tool on August 17, 2025, and by December 24, 2025 the same domain carried an AI learning platform. BEEBEE AI now sells AI training camps and enterprise AI agent consulting in New Zealand and China, and no financial report or earnings call product remains."
+    },
+    {
       "name": "Bench",
       "url": "https://tooldirectory.ai/tools/bench",
       "status": "acquired",
@@ -1066,20 +1080,6 @@
         "Finance & Trading"
       ],
       "note": "Advanced blockchain analytics engine powered by AI. The product has since been folded into Chainintel; visitors to the original URL are now redirected to chainintel.info."
-    },
-    {
-      "name": "Character AI",
-      "url": "https://tooldirectory.ai/tools/character-ai-customizable-ai-characters",
-      "status": "acquired",
-      "cause": "acquisition",
-      "deceasedAt": "2024-08-02",
-      "acquiredBy": "Google",
-      "acquirerURL": "https://www.google.com",
-      "lastKnownPricing": "Free; c.ai+ ~$9.99/mo",
-      "categories": [
-        "Fitness & Lifestyle"
-      ],
-      "note": "Character.AI, founded by Transformer co-inventor Noam Shazeer and Daniel De Freitas, built one of the most-used consumer chatbot platforms, letting people create and chat with AI characters. In August 2024 Google paid about $2.7B to license its technology and hire Shazeer, De Freitas, and part of the research team — a reverse-acquihire. The product keeps operating independently, but its founders returned to Google (Shazeer left for OpenAI in 2026)."
     },
     {
       "name": "Charlie Labs",
@@ -2283,16 +2283,16 @@
     {
       "name": "Figstack",
       "url": "https://tooldirectory.ai/tools/figstack-intelligent-coding-companion",
-      "status": "acquired",
-      "cause": "acquisition",
-      "deceasedAt": "2021-11-01",
-      "acquiredBy": "Mintlify",
-      "acquirerURL": "https://www.mintlify.com/",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2025-10-22",
+      "acquiredBy": null,
+      "acquirerURL": null,
       "lastKnownPricing": null,
       "categories": [
         "Developer Tools"
       ],
-      "note": "Figstack aids developers in understanding and documenting code efficiently. The product has since been folded into Mintlify; visitors to the original URL are now redirected to mintlify.com."
+      "note": "Figstack was an AI coding companion that explained code in plain English, translated it between programming languages, wrote docstrings and estimated time complexity. Its founders, Han Wang and Hahnbee Lee, launched it in 2021 and stopped maintaining it in 2022 to build Mintlify, a documentation platform, under the same company. The site stayed online and still offered sign-ups on June 16, 2025; by October 22, 2025 figstack.com redirected to mintlify.com. Figstack is no longer available."
     },
     {
       "name": "Firetiger",
@@ -2557,6 +2557,20 @@
       "note": "GPTZero launched in 2023 as one of the first AI-content detectors, growing to roughly 19 million users and ~$30M ARR by helping educators, publishers and developers verify whether text was AI-generated. On June 23, 2026 Superhuman announced it was acquiring the company; GPTZero’s ~30-person team joined to lead authenticity work and its detection is being built into Superhuman Go. The service is still operating."
     },
     {
+      "name": "Graphcore",
+      "url": "https://tooldirectory.ai/tools/graphcore-ai-acceleration",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2024-07-11",
+      "acquiredBy": "SoftBank Group",
+      "acquirerURL": "https://group.softbank/en",
+      "lastKnownPricing": null,
+      "categories": [
+        "AI Infrastructure"
+      ],
+      "note": "Still operating. Graphcore, the Bristol chip designer behind the IPU (Intelligence Processing Unit) processors and cloud systems for machine learning, was acquired by SoftBank Group in a deal announced on July 11, 2024; terms were not disclosed. Graphcore became a wholly owned SoftBank subsidiary and still runs under its own name from its Bristol headquarters. Its site now describes Graphcore as part of the SoftBank Group and posts company news, including a new Taipei office in 2026."
+    },
+    {
       "name": "Graphite",
       "url": "https://tooldirectory.ai/tools/graphite",
       "status": "acquired",
@@ -2734,6 +2748,20 @@
       "note": "Still operating. Mintlify acquired Helicone, the open-source LLM observability platform and AI gateway, in a deal announced on March 3, 2026; terms were undisclosed. Founders Justin Torre and Cole Gottdank joined Mintlify. Helicone stays live in maintenance mode, with security updates, new model support and bug fixes still shipping, and paid plans still on sale."
     },
     {
+      "name": "HeyPurple",
+      "url": "https://tooldirectory.ai/tools/heypurple-ai-leasing-agent",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2024-08-08",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "Workflow Automation"
+      ],
+      "note": "HeyPurple was an AI leasing agent from PurplePill AI, a Y Combinator-backed startup, that answered rental inquiries from Zillow, Apartments.com, Craigslist and other channels around the clock so landlords and property managers never missed a lead. In the summer of 2024 the company dropped it: heypurple.ai still showed the leasing agent on July 27, 2024, and by August 8, 2024 the same company used the site for Purple, a text-message assistant that sells household items on online marketplaces. The leasing agent is no longer offered."
+    },
+    {
       "name": "Highspot",
       "url": "https://tooldirectory.ai/tools/highspot-sales-enablement-platform",
       "status": "acquired",
@@ -2859,6 +2887,20 @@
         "Workflow Automation"
       ],
       "note": "Induced AI's browser-agent platform went offline in July 2026 without an announcement: induced.ai has served Vercel's disabled-deployment notice in every check since, meaning the deployment was switched off rather than merely broken. Last verified live 1 July 2026."
+    },
+    {
+      "name": "Inductor",
+      "url": "https://tooldirectory.ai/tools/inductor-llm-application-tool",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2024-11-26",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "Developer Tools"
+      ],
+      "note": "Inductor was a developer platform for prototyping, evaluating, improving and observing LLM applications, with custom playgrounds, test suites and a Python SDK. In November 2024 the company changed course to AI agents for ecommerce and retail merchandising teams: inductor.ai still sold the LLM platform on November 7, 2024 and showed the commerce agents by November 26, 2024. Its last SDK release on PyPI came in September 2024, and its documentation site no longer loads. The LLM platform is no longer offered."
     },
     {
       "name": "iNeuron.ai",
@@ -3219,7 +3261,7 @@
         "AI/ML Models",
         "LLM Gateways & Serving"
       ],
-      "note": "Lepton AI was a cloud-native AI inference platform founded in 2023 by Yangqing Jia, the creator of Caffe and former leader of Alibaba's PAI ML platform. The company built high-performance serving infrastructure for LLMs and multi-modal models, competing with Together AI and Fireworks. NVIDIA acquired Lepton in May 2025, joining OctoAI as another inference-platform consolidation under the chip vendor. Lepton's tech and team now power NVIDIA's enterprise inference cloud strategy alongside NIM. The standalone product is being sunset as customers migrate to NVIDIA's broader offerings."
+      "note": "Still operating. Lepton AI was a cloud-native AI inference platform founded in 2023 by Yangqing Jia, the creator of Caffe and former leader of Alibaba's PAI ML platform, competing with Together AI and Fireworks. NVIDIA acquired Lepton in spring 2025 without a public announcement, joining OctoAI as another inference platform bought by the chip vendor. NVIDIA still sells the product as NVIDIA DGX Cloud Lepton, a marketplace for GPU compute, and lepton.ai now redirects to that page."
     },
     {
       "name": "Level AI",
@@ -3371,6 +3413,20 @@
         "BI & Analytics"
       ],
       "note": "Locale.ai was a geospatial operations-intelligence platform for companies with moving assets such as delivery fleets, vehicles, and field teams, working with customers including Bounce and Dunzo. It raised about $5M from investors including Chiratae Ventures and Better Capital. In early 2025 the founders wound the company down in a process widely described as an ethical closure, giving customers notice and returning remaining capital."
+    },
+    {
+      "name": "Log10",
+      "url": "https://tooldirectory.ai/tools/log10-llm-accuracy",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2025-06-22",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "Developer Tools"
+      ],
+      "note": "Log10 was a platform for improving the accuracy of LLM applications, with logging, evaluation, AutoFeedback models that scored outputs, synthetic training data and an open-source Python SDK. In 2025 Log10, Inc. turned to Everest, an agentic AI platform that drafts regulatory and clinical documents for pharma and medtech companies. The SDK repository was archived in February 2025, log10.io still showed the LLM accuracy platform on April 25, 2025, and by June 22, 2025 it redirected to Everest. The LLM accuracy product is no longer offered."
     },
     {
       "name": "Logome.ai",
@@ -5214,7 +5270,7 @@
       "url": "https://tooldirectory.ai/tools/run-ai-ai-lifecycle-management",
       "status": "acquired",
       "cause": "acquisition",
-      "deceasedAt": "2024-12-30",
+      "deceasedAt": "2024-04-24",
       "acquiredBy": "NVIDIA",
       "acquirerURL": "https://www.nvidia.com",
       "lastKnownPricing": null,
@@ -6157,6 +6213,20 @@
         "Developer Tools"
       ],
       "note": "Vellum began as a developer platform for building and testing LLM applications, then pivoted in 2026 to a personal AI assistant. It shut that platform down on November 2, 2026, citing fierce competition and weak distribution: cloud-hosted assistants stopped working, logins closed and user data was deleted. The open-source assistant harness lives on as Cadet, a fork maintained by Vellum's founding engineer."
+    },
+    {
+      "name": "Velos",
+      "url": "https://tooldirectory.ai/tools/gradientj-nlp-platform",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2024-06-17",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "Developer Tools"
+      ],
+      "note": "GradientJ was a Y Combinator-backed platform (Winter 2023 batch) for building, testing, deploying and managing applications on large language models such as GPT-4, with a prompt editor, knowledge bases, an app builder and inference APIs. In spring 2024 the company dropped it: gradientj.com still showed the LLM app platform on April 18, 2024, and by June 17, 2024 it sold AI automation for back-office work. The company later renamed itself Velos, and gradientj.com now redirects to tryvelos.com, an AI back-office service for specialty insurance MGAs."
     },
     {
       "name": "Virtue AI",

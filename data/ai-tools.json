@@ -3,8 +3,8 @@
   "sourceUrl": "https://tooldirectory.ai/feed/catalog.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-05T21:52:32.398Z",
-  "count": 2583,
+  "feedGeneratedAt": "2026-12-08T02:01:51.125Z",
+  "count": 2577,
   "tools": [
     {
       "name": "01.AI",
@@ -3276,6 +3276,20 @@
       "updatedAt": "2026-12-04T12:24:32.162Z"
     },
     {
+      "name": "Autonomous Security (formerly MCPTotal)",
+      "url": "https://tooldirectory.ai/tools/mcp-total",
+      "visitURL": "https://a16y.ai/",
+      "description": "Autonomous Security (formerly MCPTotal) secures AI agents on endpoints, browsers, SaaS and cloud, with an MCP and skills scanner and an MCP gateway.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Security & Governance",
+        "AI Agents"
+      ],
+      "updatedAt": "2026-12-05T23:48:55.691Z"
+    },
+    {
       "name": "Avaamo",
       "url": "https://tooldirectory.ai/tools/avaamo-enterprise-conversational-ai",
       "visitURL": "https://avaamo.ai/",
@@ -3819,19 +3833,6 @@
       "updatedAt": "2026-09-25T18:21:48.466Z"
     },
     {
-      "name": "BeeBee AI",
-      "url": "https://tooldirectory.ai/tools/beebee-ai-financial-insights",
-      "visitURL": "https://www.beebee.ai/",
-      "description": "Simplifying financial reports and earnings calls for investors.",
-      "pricingModel": "Freemium",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Finance & Trading"
-      ],
-      "updatedAt": "2026-11-26T04:02:16.456Z"
-    },
-    {
       "name": "Beehiiv AI",
       "url": "https://tooldirectory.ai/tools/beehiiv-ai-tools-for-newsletter-operators",
       "visitURL": "https://www.beehiiv.com/create/ai",
@@ -4124,9 +4125,10 @@
       "editorScore": 3.4,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Workflow Automation",
+        "AI Content Writing"
       ],
-      "updatedAt": "2026-12-04T17:18:11.422Z"
+      "updatedAt": "2026-12-06T21:25:09.574Z"
     },
     {
       "name": "Blink",
@@ -5557,9 +5559,10 @@
       "editorScore": 3.2,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Workflow Automation",
+        "Customer Support"
       ],
-      "updatedAt": "2026-12-04T17:17:38.457Z"
+      "updatedAt": "2026-12-06T21:24:44.889Z"
     },
     {
       "name": "ChainGPT",
@@ -5626,7 +5629,7 @@
       "categories": [
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-05T00:01:59.834Z"
+      "updatedAt": "2026-12-06T02:00:13.335Z"
     },
     {
       "name": "Chargeblast",
@@ -5885,15 +5888,15 @@
     {
       "name": "Chopcast",
       "url": "https://tooldirectory.ai/tools/chopcast-content-repurposing-platform",
-      "visitURL": "https://www.chopcast.io/linkedin-personal-branding-as-a-service",
-      "description": "Automatically turn key moments in webinars and video podcasts into shareable clips",
+      "visitURL": "https://www.chopcast.io/",
+      "description": "Chopcast is a done-for-you LinkedIn personal branding service that turns interviews and podcasts into short-form video clips, with free AI clip tools.",
       "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Video Creation"
       ],
-      "updatedAt": "2026-11-26T03:59:38.684Z"
+      "updatedAt": "2026-12-05T23:41:43.995Z"
     },
     {
       "name": "Chorus",
@@ -6009,14 +6012,14 @@
       "name": "Clari",
       "url": "https://tooldirectory.ai/tools/clari-revenue-platform",
       "visitURL": "https://www.clari.com/",
-      "description": "Revenue platform for forecasting, pipeline inspection, and deal execution.",
+      "description": "Clari Forecast is sales forecasting software. Clari and Salesloft have merged, and clari.com now redirects to salesloft.com.",
       "pricingModel": "Free Trial",
       "editorScore": 3.6,
       "scoredAt": "2026-12-04",
       "categories": [
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-04T20:23:43.829Z"
+      "updatedAt": "2026-12-05T23:43:43.884Z"
     },
     {
       "name": "Clari Copilot",
@@ -8233,9 +8236,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "AI Infrastructure"
+        "AI Infrastructure",
+        "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T20:16:05.139Z"
+      "updatedAt": "2026-12-06T21:24:55.124Z"
     },
     {
       "name": "Decagon",
@@ -9831,14 +9835,14 @@
       "name": "Einstein",
       "url": "https://tooldirectory.ai/tools/einstein",
       "visitURL": "https://www.salesforce.com/artificial-intelligence/",
-      "description": "AI-driven CRM solutions for personalized customer interactions.",
+      "description": "Salesforce Einstein covers AI features inside Salesforce, including the Einstein Trust Layer, a set of data and privacy controls for generative AI.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-11-26T04:19:08.629Z"
+      "updatedAt": "2026-12-05T23:43:49.332Z"
     },
     {
       "name": "Elai.io",
@@ -10852,19 +10856,6 @@
         "AI App Builders"
       ],
       "updatedAt": "2026-12-05T00:02:53.189Z"
-    },
-    {
-      "name": "Figstack",
-      "url": "https://tooldirectory.ai/tools/figstack-intelligent-coding-companion",
-      "visitURL": "https://www.figstack.com/",
-      "description": "Figstack aids developers in understanding and documenting code efficiently.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Developer Tools"
-      ],
-      "updatedAt": "2026-11-26T13:29:54.168Z"
     },
     {
       "name": "Figure",
@@ -12902,7 +12893,7 @@
       "categories": [
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-11-26T04:21:22.803Z"
+      "updatedAt": "2026-12-05T23:38:32.872Z"
     },
     {
       "name": "Graphite",
@@ -13711,19 +13702,6 @@
       "updatedAt": "2026-12-04T17:22:48.739Z"
     },
     {
-      "name": "HeyPurple",
-      "url": "https://tooldirectory.ai/tools/heypurple-ai-leasing-agent",
-      "visitURL": "https://www.heypurple.ai/",
-      "description": "AI-powered leasing agent for automating property management tasks.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Workflow Automation"
-      ],
-      "updatedAt": "2026-08-05T01:41:25.265Z"
-    },
-    {
       "name": "Hi Auto",
       "url": "https://tooldirectory.ai/tools/hi-auto-ai-automotive",
       "visitURL": "https://hi.auto/",
@@ -14493,9 +14471,10 @@
       "editorScore": 3.9,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Workflow Automation",
+        "Legal Assistant"
       ],
-      "updatedAt": "2026-12-05T01:55:29.760Z"
+      "updatedAt": "2026-12-06T21:24:31.070Z"
     },
     {
       "name": "IconifyAI",
@@ -14588,7 +14567,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-05T01:56:20.965Z"
+      "updatedAt": "2026-12-07T05:55:56.441Z"
     },
     {
       "name": "Imagine with Meta AI",
@@ -14726,19 +14705,6 @@
         "Finance & Trading"
       ],
       "updatedAt": "2026-11-25T20:08:26.562Z"
-    },
-    {
-      "name": "Inductor",
-      "url": "https://tooldirectory.ai/tools/inductor-llm-application-tool",
-      "visitURL": "https://inductor.ai/",
-      "description": "Evaluate, ensure, and improve the quality of LLM applications.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Developer Tools"
-      ],
-      "updatedAt": "2026-11-26T17:15:05.508Z"
     },
     {
       "name": "Infinite Talk AI Tools",
@@ -15491,22 +15457,23 @@
       "editorScore": 4.2,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Productivity"
+        "Productivity",
+        "Customer Support"
       ],
-      "updatedAt": "2026-12-04T14:13:03.241Z"
+      "updatedAt": "2026-12-06T21:24:58.583Z"
     },
     {
       "name": "Journey",
       "url": "https://tooldirectory.ai/tools/journey-interactive-storytelling-platform",
       "visitURL": "https://www.journey.io/",
-      "description": "Journey offers a platform for storytelling, combining responsive slides, video recording, and interactive blocks to enhance pitches and presentations.",
+      "description": "Turns a deck, memo, video or calendar link into one shareable page per reader, with open and return tracking. Works inside Claude.",
       "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-06-01T01:52:15.662Z"
+      "updatedAt": "2026-12-05T23:48:10.669Z"
     },
     {
       "name": "Joy by Indiegoodies",
@@ -15900,7 +15867,7 @@
     {
       "name": "Keychain",
       "url": "https://tooldirectory.ai/tools/ai-cpg-manufacturing-platform-keychain",
-      "visitURL": "http://www.keychain.com",
+      "visitURL": "https://www.keychain.com",
       "description": "An AI platform that helps food and beverage brands match with manufacturers.",
       "pricingModel": "Free",
       "editorScore": null,
@@ -15908,7 +15875,7 @@
       "categories": [
         "Workflow Automation"
       ],
-      "updatedAt": "2026-08-05T01:46:43.609Z"
+      "updatedAt": "2026-12-05T23:43:08.148Z"
     },
     {
       "name": "Keyword Insights",
@@ -17137,7 +17104,7 @@
     {
       "name": "Lepton AI",
       "url": "https://tooldirectory.ai/tools/lepton-ai",
-      "visitURL": "https://lepton.ai",
+      "visitURL": "https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/",
       "description": "Cloud-native AI inference platform built by Caffe creator Yangqing Jia. Acquired by NVIDIA in May 2025 to power the inference cloud strategy.",
       "pricingModel": "Freemium",
       "editorScore": null,
@@ -17147,7 +17114,7 @@
         "AI/ML Models",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-07-13T01:46:30.567Z"
+      "updatedAt": "2026-12-06T01:50:59.635Z"
     },
     {
       "name": "LetsAsk.AI",
@@ -17382,14 +17349,14 @@
       "name": "LimeWire",
       "url": "https://tooldirectory.ai/tools/limewire",
       "visitURL": "https://limewire.com/",
-      "description": "LimeWire is a platform for creating, publishing, and monetizing content using AI, including generative images, music, and audio.",
+      "description": "LimeWire is a browser-based file sharing service for uploading, editing and sharing files of any size, with AI tools for images, video and documents.",
       "pricingModel": "Paid",
       "editorScore": 3.1,
       "scoredAt": "2026-12-04",
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T15:18:35.159Z"
+      "updatedAt": "2026-12-05T23:43:39.419Z"
     },
     {
       "name": "Limina",
@@ -17680,19 +17647,6 @@
       "updatedAt": "2026-12-05T02:12:10.365Z"
     },
     {
-      "name": "Log10",
-      "url": "https://tooldirectory.ai/tools/log10-llm-accuracy",
-      "visitURL": "https://everest.log10.io/",
-      "description": "AI-powered platform for enhancing and monitoring LLM accuracy with synthetic data.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Developer Tools"
-      ],
-      "updatedAt": "2026-12-05T02:12:37.611Z"
-    },
-    {
       "name": "Logically",
       "url": "https://tooldirectory.ai/tools/logically",
       "visitURL": "https://logically.app/",
@@ -17753,9 +17707,10 @@
       "editorScore": 4.2,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Developer Tools"
+        "Developer Tools",
+        "BI & Analytics"
       ],
-      "updatedAt": "2026-12-04T17:49:40.425Z"
+      "updatedAt": "2026-12-06T21:24:38.430Z"
     },
     {
       "name": "Looka",
@@ -18823,20 +18778,6 @@
       "updatedAt": "2026-12-04T18:25:58.158Z"
     },
     {
-      "name": "MCPTotal",
-      "url": "https://tooldirectory.ai/tools/mcp-total",
-      "visitURL": "https://a16y.ai/",
-      "description": "MCPTotal is the infrastructure platform for Model Context Protocol (MCP) — discover, deploy, and manage MCP servers connecting AI agents to enterprise tool",
-      "pricingModel": "Freemium",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "AI Infrastructure",
-        "AI Agents"
-      ],
-      "updatedAt": "2026-11-26T02:15:28.855Z"
-    },
-    {
       "name": "MealMind",
       "url": "https://tooldirectory.ai/tools/ai-meal-planning-mealmind",
       "visitURL": "https://mealmind.io/",
@@ -19150,9 +19091,9 @@
       "editorScore": 3.2,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Developer Tools"
+        "Coding Assistants"
       ],
-      "updatedAt": "2026-12-04T19:09:13.964Z"
+      "updatedAt": "2026-12-06T21:24:49.846Z"
     },
     {
       "name": "Metadome.ai",
@@ -19361,14 +19302,14 @@
       "name": "Minded",
       "url": "https://tooldirectory.ai/tools/minded",
       "visitURL": "https://www.minded.com/",
-      "description": "AI platform for insurance agents to manage and optimize customer support workflows with high accuracy.",
+      "description": "AI agent that finds its own work across finance, sales, HR, operations and support, and learns tasks by demonstration.",
       "pricingModel": "Paid",
       "editorScore": 3.7,
       "scoredAt": "2026-12-04",
       "categories": [
         "Customer Support"
       ],
-      "updatedAt": "2026-12-04T17:19:22.746Z"
+      "updatedAt": "2026-12-05T23:48:06.887Z"
     },
     {
       "name": "Mindflow",
@@ -19438,17 +19379,17 @@
       "updatedAt": "2026-12-04T19:11:33.654Z"
     },
     {
-      "name": "MindsDB",
+      "name": "MindsHub (formerly MindsDB)",
       "url": "https://tooldirectory.ai/tools/mindsdb",
       "visitURL": "https://mindshub.ai/",
-      "description": "Simplifies the process of applying machine learning to end-user applications.",
+      "description": "MindsHub, formerly MindsDB, gives you a choice of AI models through one API (MindsHub Inference) and an agent workspace (MindsHub Agents).",
       "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-06-01T01:36:39.081Z"
+      "updatedAt": "2026-12-05T23:41:56.603Z"
     },
     {
       "name": "MindStudio",
@@ -20346,14 +20287,14 @@
       "name": "Mutiny",
       "url": "https://tooldirectory.ai/tools/ai-powered-b2b-web-personalization",
       "visitURL": "https://www.mutinyhq.com/",
-      "description": "No-code AI platform for B2B web personalization to boost conversions.",
+      "description": "Mutiny is a sales assistant for customer-facing work: it learns your voice from past emails, drafts follow-ups, prepares meetings and updates your CRM.",
       "pricingModel": "Paid",
       "editorScore": 3.6,
       "scoredAt": "2026-12-04",
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-04T16:30:16.986Z"
+      "updatedAt": "2026-12-05T23:42:41.232Z"
     },
     {
       "name": "My AskAI",
@@ -20622,7 +20563,7 @@
       "name": "Nectar AI",
       "url": "https://tooldirectory.ai/tools/nectar-ai",
       "visitURL": "https://nectar.ai/",
-      "description": "Create, Interact, and chat with your dream girlfriend with Nectar AI",
+      "description": "Browser-based AI companion site with chat, images, video and voice, a character creator, fantasies and a free plan.",
       "pricingModel": "Freemium",
       "editorScore": 2.8,
       "scoredAt": "2026-12-03",
@@ -20630,7 +20571,7 @@
         "NSFW",
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-05T21:32:50.391Z"
+      "updatedAt": "2026-12-06T02:19:22.338Z"
     },
     {
       "name": "Nectar Social",
@@ -22545,14 +22486,14 @@
       "name": "Paradigm",
       "url": "https://tooldirectory.ai/tools/paradigm-ai-task-automation",
       "visitURL": "https://www.paradigmai.com/",
-      "description": "AI Coding assistant for smart contract development in Solidity and Vyper.",
+      "description": "AI platform that connects a firm's internal knowledge with external market data for account and market research, with agents and signals.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Workflow Automation"
       ],
-      "updatedAt": "2026-11-26T17:07:54.164Z"
+      "updatedAt": "2026-12-05T23:50:49.131Z"
     },
     {
       "name": "Paradox",
@@ -23306,9 +23247,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "AI Infrastructure"
+        "AI Infrastructure",
+        "Engineering & Simulation"
       ],
-      "updatedAt": "2026-05-19T00:21:46.195Z"
+      "updatedAt": "2026-12-06T21:25:04.821Z"
     },
     {
       "name": "Picfans",
@@ -23660,14 +23602,14 @@
       "name": "Pixelcut",
       "url": "https://tooldirectory.ai/tools/pixelcut",
       "visitURL": "https://www.Pixelcut.ai",
-      "description": "Free AI photo editor for easy product photo creation.",
-      "pricingModel": "Free",
+      "description": "AI photo editor for easy product photo creation.",
+      "pricingModel": "Freemium",
       "editorScore": 3.9,
       "scoredAt": "2026-12-03",
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T12:45:26.989Z"
+      "updatedAt": "2026-12-06T01:50:57.704Z"
     },
     {
       "name": "PixieBrix",
@@ -24644,9 +24586,10 @@
       "scoredAt": "2026-12-03",
       "categories": [
         "Developer Tools",
-        "AI Agents"
+        "AI Agents",
+        "Coding Assistants"
       ],
-      "updatedAt": "2026-12-04T12:28:25.328Z"
+      "updatedAt": "2026-12-06T21:25:20.368Z"
     },
     {
       "name": "Qualified.com",
@@ -25510,14 +25453,14 @@
       "name": "Relume Library",
       "url": "https://tooldirectory.ai/tools/relume-library",
       "visitURL": "https://www.relume.ai/",
-      "description": "Access the world’s largest library of Figma & Webflow components and build better websites in hours, not days.",
+      "description": "Relume is an AI website builder for simple marketing sites: turn a site, document or notes into a published site, with export to Figma, Webflow or React.",
       "pricingModel": "Free Trial",
       "editorScore": 3.7,
       "scoredAt": "2026-12-03",
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T12:23:48.524Z"
+      "updatedAt": "2026-12-05T23:41:50.032Z"
     },
     {
       "name": "Remail",
@@ -25701,7 +25644,7 @@
       "name": "Resemble AI",
       "url": "https://tooldirectory.ai/tools/resemble-ai",
       "visitURL": "https://www.resemble.ai/",
-      "description": "Generative voice AI plus deepfake detection — voice cloning, TTS, and content security.",
+      "description": "Deepfake detection, watermarking and voice identity APIs for audio, video and images. No longer sells voice generation.",
       "pricingModel": "Freemium",
       "editorScore": 4,
       "scoredAt": "2026-12-04",
@@ -25709,7 +25652,7 @@
         "AI Audio Creation",
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T18:22:30.703Z"
+      "updatedAt": "2026-12-05T23:47:55.633Z"
     },
     {
       "name": "Resistant AI",
@@ -25907,14 +25850,14 @@
       "name": "Riff",
       "url": "https://tooldirectory.ai/tools/databutton-ai-app-development",
       "visitURL": "https://riff.ai/",
-      "description": "Platform for rapidly building AI apps with conversational prompting.",
+      "description": "AI agent platform for industrial operations, connected to ERPs such as SAP, Dynamics 365 and Infor. Formerly Databutton.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-11-26T13:34:45.710Z"
+      "updatedAt": "2026-12-05T23:47:51.786Z"
     },
     {
       "name": "Riffusion",
@@ -26168,7 +26111,7 @@
         "BI & Analytics",
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T14:00:53.852Z"
+      "updatedAt": "2026-12-06T14:29:43.998Z"
     },
     {
       "name": "Roketfy",
@@ -26302,7 +26245,7 @@
       "categories": [
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-12-05T21:47:31.550Z"
+      "updatedAt": "2026-12-06T01:50:58.288Z"
     },
     {
       "name": "Runable",
@@ -26433,14 +26376,14 @@
       "name": "Rytr",
       "url": "https://tooldirectory.ai/tools/rytr-ai-writing-assistant",
       "visitURL": "https://rytr.me/",
-      "description": "Rytr is an AI-powered writing assistant for creating high-quality content efficiently.",
+      "description": "Rytr is an AI relationship manager and follow-up assistant that turns email, calendar, Slack and meeting notes into daily briefs and follow-up drafts.",
       "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "AI Content Writing"
       ],
-      "updatedAt": "2026-09-20T16:41:47.047Z"
+      "updatedAt": "2026-12-05T23:42:54.274Z"
     },
     {
       "name": "saasyDB",
@@ -26655,15 +26598,16 @@
       "name": "Salespeak",
       "url": "https://tooldirectory.ai/tools/salespeak",
       "visitURL": "https://salespeak.ai",
-      "description": "AI Sales Brain that delivers founder-level conversations across web, email, and LLM search 24/7. Inbound lead engagement and conversion tool.",
-      "pricingModel": "Paid",
+      "description": "AI for B2B go-to-market teams: keeps a company’s facts current for AI agents and answers buyers on its website.",
+      "pricingModel": "Freemium",
       "editorScore": 3.3,
       "scoredAt": "2026-12-04",
       "categories": [
         "Sales & RevOps",
-        "Customer Support"
+        "Marketing & SEO",
+        "AI Agents"
       ],
-      "updatedAt": "2026-12-05T02:33:38.066Z"
+      "updatedAt": "2026-12-05T22:23:27.376Z"
     },
     {
       "name": "Salient",
@@ -28783,16 +28727,16 @@
       "name": "Spara Scout",
       "url": "https://tooldirectory.ai/tools/spara-scout",
       "visitURL": "https://www.spara.com/scout",
-      "description": "Spara Scout is an AI sales assistant that turns buying signals into account picks and outreach drafts for each rep.",
-      "pricingModel": "Freemium",
-      "editorScore": 3.1,
+      "description": "Spara Scout is an AI sales assistant that drafts follow-ups after calls, nudges stalled deals and writes signal-based outreach for each rep to review.",
+      "pricingModel": "Paid",
+      "editorScore": 4.4,
       "scoredAt": "2026-12-04",
       "categories": [
         "Sales & RevOps",
         "AI SDRs",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T20:25:38.227Z"
+      "updatedAt": "2026-12-07T23:28:25.120Z"
     },
     {
       "name": "Speak",
@@ -29796,14 +29740,14 @@
       "name": "SuperAlign",
       "url": "https://tooldirectory.ai/tools/pureml-ai-governance-risk-management",
       "visitURL": "https://superalign.ai/",
-      "description": "AI-powered data catalog and metadata management solution for governing data assets, ensuring regulatory compliance, and mitigating risks through robust metadata management.",
+      "description": "SuperAlign is an AI security platform that finds AI agents, MCP servers, skills, extensions and models in a company, scores them and controls what they do at runtime.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Security & Governance"
       ],
-      "updatedAt": "2026-11-26T04:19:58.881Z"
+      "updatedAt": "2026-12-05T23:42:43.185Z"
     },
     {
       "name": "SuperAnnotate",
@@ -29932,7 +29876,7 @@
       "name": "Superwise AI",
       "url": "https://tooldirectory.ai/tools/superwise-ai-model-observability",
       "visitURL": "https://superwise.ai/",
-      "description": "An advanced model observability platform designed to detect and resolve issues related to integrity, drift, performance, bias, and explainability in ML models.",
+      "description": "SUPERWISE helps businesses assess AI readiness and build, govern and run AI systems, and offers SUPERWISE Sentinel (early access) and SUPERWISE Chat.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
@@ -29940,7 +29884,7 @@
         "AI Infrastructure",
         "Developer Tools"
       ],
-      "updatedAt": "2026-11-26T04:20:11.430Z"
+      "updatedAt": "2026-12-05T23:42:52.885Z"
     },
     {
       "name": "Surfe",
@@ -30754,14 +30698,14 @@
       "name": "Tenyks AI",
       "url": "https://tooldirectory.ai/tools/tenyks-ai-computer-vision-platform",
       "visitURL": "https://www.tenyks.ai/",
-      "description": "AI platform for enhancing computer vision teams and model development.",
+      "description": "Video AI agents for restaurants, retail and hospitality that run on existing cameras. Developer platform for vision datasets also documented.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Science & Research"
       ],
-      "updatedAt": "2026-11-26T13:34:11.383Z"
+      "updatedAt": "2026-12-05T23:48:08.869Z"
     },
     {
       "name": "Tenzai",
@@ -32680,7 +32624,7 @@
         "AI Infrastructure",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-05T02:39:31.246Z"
+      "updatedAt": "2026-12-05T22:32:35.137Z"
     },
     {
       "name": "VAST Data",
@@ -32714,14 +32658,14 @@
       "name": "VectorShift",
       "url": "https://tooldirectory.ai/tools/vectorshift-ai-no-code-platform",
       "visitURL": "https://vectorshift.ai/",
-      "description": "Streamline AI Application Development with VectorShift",
+      "description": "AI operating system for private market investors, with a workflow platform for building AI apps and automations.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-11-26T17:09:03.662Z"
+      "updatedAt": "2026-12-05T23:48:01.794Z"
     },
     {
       "name": "VectorVest",
@@ -32774,19 +32718,6 @@
         "E-Commerce"
       ],
       "updatedAt": "2026-11-26T17:01:48.589Z"
-    },
-    {
-      "name": "Velos",
-      "url": "https://tooldirectory.ai/tools/gradientj-nlp-platform",
-      "visitURL": "https://tryvelos.com/",
-      "description": "Platform to test, deploy, and manage NLP applications using large language models like GPT-4.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Developer Tools"
-      ],
-      "updatedAt": "2026-11-26T04:19:30.811Z"
     },
     {
       "name": "Venice AI",
@@ -32939,19 +32870,6 @@
       "updatedAt": "2026-12-04T17:20:31.062Z"
     },
     {
-      "name": "Viable",
-      "url": "https://tooldirectory.ai/tools/ai-driven-customer-feedback-analysis-viable",
-      "visitURL": "https://www.askviable.com",
-      "description": "AI-driven insights from qualitative data analysis.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Workflow Automation"
-      ],
-      "updatedAt": "2026-08-05T01:43:04.381Z"
-    },
-    {
       "name": "Vianai Systems Inc.",
       "url": "https://tooldirectory.ai/tools/vianai-human-centered-ai-enterprise",
       "visitURL": "https://www.vian.ai/",
@@ -33003,6 +32921,21 @@
         "Video Creation"
       ],
       "updatedAt": "2026-12-05T02:44:06.120Z"
+    },
+    {
+      "name": "VideoAny.ai",
+      "url": "https://tooldirectory.ai/tools/video-any-ai",
+      "visitURL": "https://videoany.ai",
+      "description": "VideoAny is an 18+ AI image and video studio that runs Wan, Seedream, MiniMax and other models from one coin balance, with templates.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Video Creation",
+        "AI Art & Image Creation",
+        "NSFW"
+      ],
+      "updatedAt": "2026-12-08T00:11:33.114Z"
     },
     {
       "name": "VideoScribe",
@@ -34715,14 +34648,14 @@
       "name": "YouCam AI Pro",
       "url": "https://tooldirectory.ai/tools/you-cam-ai-pro",
       "visitURL": "https://www.perfectcorp.com/consumer/apps/yca",
-      "description": "Top-notch AI image generator app to create high quality text-to-image result easily.",
+      "description": "Perfect Corp's iPhone and Android app for AI images and videos: text-to-image, image-to-video, talking photos and photo editing.",
       "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-11-26T13:32:06.901Z"
+      "updatedAt": "2026-12-06T02:19:14.364Z"
     },
     {
       "name": "Younet",
