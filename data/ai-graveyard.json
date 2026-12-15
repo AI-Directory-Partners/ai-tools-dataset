@@ -3,8 +3,8 @@
   "sourceUrl": "https://tooldirectory.ai/feed/graveyard.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-08T02:01:51.518Z",
-  "count": 457,
+  "feedGeneratedAt": "2026-12-15T07:18:33.750Z",
+  "count": 458,
   "tools": [
     {
       "name": "3DFY.ai",
@@ -355,6 +355,21 @@
         "AI Agents"
       ],
       "note": "Still operating. Anysphere, founded in 2022 out of MIT, built Cursor, the AI code editor that reached roughly $2.6 billion in annualized revenue. On June 16, 2026 SpaceX announced a $60 billion all-stock agreement to acquire Anysphere, the largest acquisition of a venture-backed startup on record. The deal closed in August 2026, and Anysphere and Cursor now operate as part of SpaceX."
+    },
+    {
+      "name": "Anything",
+      "url": "https://tooldirectory.ai/tools/anything",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2026-12-04",
+      "acquiredBy": null,
+      "acquirerURL": null,
+      "lastKnownPricing": null,
+      "categories": [
+        "AI App Builders",
+        "No-Code / Low-Code"
+      ],
+      "note": "Anything was an AI app builder that turned a plain-English description into a web or native mobile app with a database, sign-in and Stripe payments built in. Founded by Dhruv Amin and Marcus Lowe, it raised $11 million at a $100 million valuation in 2025. On December 4, 2026 it posted a closure notice and closed new sign-ups, and it told users by email that it was taking the company in a new direction and would no longer be an AI app builder. The editor is scheduled to switch off on December 11, 2026 and hosting on January 4, 2027."
     },
     {
       "name": "Aomni",
@@ -5287,9 +5302,10 @@
       "deceasedAt": "2022-10-06",
       "acquiredBy": "Copysmith",
       "acquirerURL": "https://copysmith.ai",
-      "lastKnownPricing": "Free tier + Saver $9/mo + Unlimited $29/mo",
+      "lastKnownPricing": "Free + Personal $19/mo + Pro $49/mo",
       "categories": [
-        "AI Content Writing"
+        "Sales & RevOps",
+        "Productivity"
       ],
       "note": "Rytr rode the first GPT-3 wave to become one of the most widely used budget AI writing apps, serving millions of creators within 18 months of its April 2021 launch. Copysmith acquired it in October 2022 to form the “Copyrytr” collective alongside Frase. The product still runs under its own name — one of the few 2021-era writing tools that never went dark."
     },
@@ -5440,16 +5456,16 @@
     {
       "name": "SEO.app",
       "url": "https://tooldirectory.ai/tools/seo-app-ai-driven-chatgpt-plugin",
-      "status": "acquired",
-      "cause": "acquisition",
-      "deceasedAt": "2026-05-26",
-      "acquiredBy": "SmythOS",
-      "acquirerURL": "https://smythos.com/",
+      "status": "shutdown",
+      "cause": "shutdown",
+      "deceasedAt": "2024-08-08",
+      "acquiredBy": null,
+      "acquirerURL": null,
       "lastKnownPricing": null,
       "categories": [
         "Marketing & SEO"
       ],
-      "note": "AI-driven SEO optimization plugin for ChatGPT. The product has since been folded into SmythOS; visitors to the original URL are now redirected to smythos.com."
+      "note": "SEO.app was an AI SEO plugin for ChatGPT, billed as the first SEO plugin in the ChatGPT store. By August 8, 2024 seo.app showed a SmythOS page calling itself the successor to the SEO.app plugin, and the plugin was no longer offered. SmythOS has made no announcement of buying SEO.app, so this is a pivot, not an acquisition. The site no longer loads."
     },
     {
       "name": "Sessions",

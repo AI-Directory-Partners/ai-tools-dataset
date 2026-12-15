@@ -3,8 +3,8 @@
   "sourceUrl": "https://tooldirectory.ai/feed/catalog.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-08T02:01:51.125Z",
-  "count": 2577,
+  "feedGeneratedAt": "2026-12-15T10:21:52.812Z",
+  "count": 2584,
   "tools": [
     {
       "name": "01.AI",
@@ -84,9 +84,10 @@
       "editorScore": 3.6,
       "scoredAt": "2026-12-04",
       "categories": [
+        "Sales & RevOps",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-05T20:09:56.031Z"
+      "updatedAt": "2026-12-11T14:50:36.031Z"
     },
     {
       "name": "1X Technologies",
@@ -166,7 +167,7 @@
       "categories": [
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-04T03:14:23.674Z"
+      "updatedAt": "2026-12-13T18:23:01.000Z"
     },
     {
       "name": "7AI",
@@ -264,7 +265,7 @@
       "categories": [
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-12-05T00:02:23.450Z"
+      "updatedAt": "2026-12-13T18:22:44.732Z"
     },
     {
       "name": "Abby",
@@ -278,7 +279,7 @@
         "Healthcare",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-09-13T16:01:48.325Z"
+      "updatedAt": "2026-12-13T16:20:14.080Z"
     },
     {
       "name": "Abel",
@@ -339,12 +340,12 @@
       "visitURL": "https://www.absorbai.com/",
       "description": "AI-powered learning management system for employee training and development.",
       "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 3.6,
+      "scoredAt": "2026-12-11",
       "categories": [
         "Education & Learning"
       ],
-      "updatedAt": "2026-08-08T23:45:38.477Z"
+      "updatedAt": "2026-12-13T18:22:57.196Z"
     },
     {
       "name": "Acceldata",
@@ -441,21 +442,21 @@
         "No-Code / Low-Code",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T01:19:32.653Z"
+      "updatedAt": "2026-12-13T16:18:41.516Z"
     },
     {
       "name": "Actualyze AI",
       "url": "https://tooldirectory.ai/tools/actualyze-ai",
       "visitURL": "https://actualyze.ai/",
       "description": "Actualyze AI is an enterprise control plane that governs, secures, and routes every AI request from one OpenAI-compatible layer, no code changes.",
-      "pricingModel": "Paid",
+      "pricingModel": "Free Trial",
       "editorScore": 3.8,
       "scoredAt": "2026-12-04",
       "categories": [
         "AI Infrastructure",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-04T18:26:16.191Z"
+      "updatedAt": "2026-12-11T14:38:48.918Z"
     },
     {
       "name": "Ada",
@@ -523,7 +524,7 @@
         "AI Content Writing",
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T20:21:50.103Z"
+      "updatedAt": "2026-12-13T18:22:33.009Z"
     },
     {
       "name": "Adobe Enhance Speech",
@@ -690,6 +691,20 @@
       "updatedAt": "2026-12-04T14:07:29.648Z"
     },
     {
+      "name": "AgentPhone",
+      "url": "https://tooldirectory.ai/tools/agentphone",
+      "visitURL": "https://agentphone.ai/",
+      "description": "AgentPhone gives AI agents their own phone numbers for calls, SMS, iMessage, WhatsApp and RCS through one API and one webhook.",
+      "pricingModel": "Free Trial",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Voice AI",
+        "AI Infrastructure"
+      ],
+      "updatedAt": "2026-12-11T14:45:07.865Z"
+    },
+    {
       "name": "Agility Writer",
       "url": "https://tooldirectory.ai/tools/agilitywriter-ai-article-creation",
       "visitURL": "https://agilitywriter.ai/",
@@ -730,7 +745,7 @@
         "Marketing & SEO",
         "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-04T14:05:49.795Z"
+      "updatedAt": "2026-12-08T03:03:16.450Z"
     },
     {
       "name": "AI Checklist Generator",
@@ -889,7 +904,7 @@
       "categories": [
         "MCP Servers"
       ],
-      "updatedAt": "2026-12-04T15:14:28.640Z"
+      "updatedAt": "2026-12-13T16:18:48.979Z"
     },
     {
       "name": "AI-Writer.com",
@@ -1034,7 +1049,7 @@
       "categories": [
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-04T12:24:40.155Z"
+      "updatedAt": "2026-12-08T03:00:56.108Z"
     },
     {
       "name": "Aidoc",
@@ -1243,7 +1258,7 @@
         "Music Creation",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T17:21:20.133Z"
+      "updatedAt": "2026-12-08T03:02:56.803Z"
     },
     {
       "name": "Aiwo",
@@ -1340,7 +1355,7 @@
         "Insurance",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-05T01:20:04.064Z"
+      "updatedAt": "2026-12-08T03:04:50.551Z"
     },
     {
       "name": "Alai",
@@ -1529,7 +1544,7 @@
         "Security & Governance",
         "AI Agents"
       ],
-      "updatedAt": "2026-11-13T03:54:20.032Z"
+      "updatedAt": "2026-12-13T03:55:25.922Z"
     },
     {
       "name": "AlphaSense",
@@ -1666,7 +1681,7 @@
         "Browser Agents",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T03:17:13.790Z"
+      "updatedAt": "2026-12-08T02:30:36.821Z"
     },
     {
       "name": "Amazon Q Developer",
@@ -1758,7 +1773,7 @@
       "categories": [
         "Education & Learning"
       ],
-      "updatedAt": "2026-12-04T14:10:19.769Z"
+      "updatedAt": "2026-12-13T16:19:33.553Z"
     },
     {
       "name": "Amp",
@@ -1799,7 +1814,7 @@
         "Sales & RevOps",
         "AI SDRs"
       ],
-      "updatedAt": "2026-12-04T16:52:46.010Z"
+      "updatedAt": "2026-12-08T03:02:11.448Z"
     },
     {
       "name": "Ampsortation",
@@ -1867,7 +1882,7 @@
         "Science & Research",
         "Education & Learning"
       ],
-      "updatedAt": "2026-12-04T14:11:35.632Z"
+      "updatedAt": "2026-12-13T16:19:19.131Z"
     },
     {
       "name": "AnChain.AI",
@@ -1921,7 +1936,7 @@
       "categories": [
         "NSFW"
       ],
-      "updatedAt": "2026-12-04T17:10:32.331Z"
+      "updatedAt": "2026-12-08T03:01:11.298Z"
     },
     {
       "name": "AniEraser",
@@ -1935,7 +1950,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-04T14:04:12.543Z"
+      "updatedAt": "2026-12-13T16:19:59.340Z"
     },
     {
       "name": "Anima",
@@ -2103,20 +2118,6 @@
       "updatedAt": "2026-11-25T17:11:59.638Z"
     },
     {
-      "name": "Anything",
-      "url": "https://tooldirectory.ai/tools/anything",
-      "visitURL": "https://www.anything.com/",
-      "description": "Anything is an AI app builder that turns a plain-English description into a mobile or web app with database, auth, and payments included.",
-      "pricingModel": "Freemium",
-      "editorScore": 3.4,
-      "scoredAt": "2026-12-04",
-      "categories": [
-        "AI App Builders",
-        "No-Code / Low-Code"
-      ],
-      "updatedAt": "2026-12-04T14:01:13.041Z"
-    },
-    {
       "name": "AnythingLLM",
       "url": "https://tooldirectory.ai/tools/anythingllm-private-ai-chatbot",
       "visitURL": "https://anythingllm.com/",
@@ -2127,7 +2128,7 @@
       "categories": [
         "Vector DBs & RAG"
       ],
-      "updatedAt": "2026-12-05T20:45:43.146Z"
+      "updatedAt": "2026-12-08T03:04:30.541Z"
     },
     {
       "name": "Anyword",
@@ -2273,7 +2274,7 @@
         "Automotive",
         "Engineering & Simulation"
       ],
-      "updatedAt": "2026-12-04T20:22:16.252Z"
+      "updatedAt": "2026-12-08T02:30:04.738Z"
     },
     {
       "name": "Appointy",
@@ -2470,6 +2471,20 @@
       "updatedAt": "2026-12-04T15:20:09.675Z"
     },
     {
+      "name": "Aria Ads",
+      "url": "https://tooldirectory.ai/tools/aria-ads",
+      "visitURL": "https://trustaria.co/?utm_source=tooldirectory&utm_medium=directory&utm_campaign=profiles",
+      "description": "Aria Ads is an ad network for AI apps that shows one labeled sponsored recommendation next to the answer. Pre-launch, onboarding launch publishers.",
+      "pricingModel": "Free",
+      "editorScore": 2.7,
+      "scoredAt": "2026-12-10",
+      "categories": [
+        "Marketing & SEO",
+        "Developer Tools"
+      ],
+      "updatedAt": "2026-12-12T23:59:00.970Z"
+    },
+    {
       "name": "Arini AI",
       "url": "https://tooldirectory.ai/tools/arini-ai-receptionist-dental-practices",
       "visitURL": "https://www.arini.ai/",
@@ -2620,6 +2635,21 @@
         "MCP Servers"
       ],
       "updatedAt": "2026-12-05T01:22:51.189Z"
+    },
+    {
+      "name": "Ascerta (formerly Pay-i)",
+      "url": "https://tooldirectory.ai/tools/pay-i",
+      "visitURL": "https://ascerta.com/",
+      "description": "Pay-i is the AI cost observability and governance platform tracking spend across OpenAI, Anthropic, Google, and self-hosted models. Khosla Ventures-backed.",
+      "pricingModel": "Paid",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "AI Infrastructure",
+        "BI & Analytics",
+        "LLM Observability & Evals"
+      ],
+      "updatedAt": "2026-12-11T14:40:56.921Z"
     },
     {
       "name": "Asenion",
@@ -3082,7 +3112,7 @@
         "Healthcare",
         "Voice AI"
       ],
-      "updatedAt": "2026-12-04T19:19:56.525Z"
+      "updatedAt": "2026-12-13T16:21:27.652Z"
     },
     {
       "name": "Augury",
@@ -3243,9 +3273,9 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "No-Code / Low-Code"
+        "AI Content Writing"
       ],
-      "updatedAt": "2026-11-26T17:17:04.405Z"
+      "updatedAt": "2026-12-11T14:40:10.399Z"
     },
     {
       "name": "AutoLeap",
@@ -3280,14 +3310,14 @@
       "url": "https://tooldirectory.ai/tools/mcp-total",
       "visitURL": "https://a16y.ai/",
       "description": "Autonomous Security (formerly MCPTotal) secures AI agents on endpoints, browsers, SaaS and cloud, with an MCP and skills scanner and an MCP gateway.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Security & Governance",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T23:48:55.691Z"
+      "updatedAt": "2026-12-13T18:51:47.086Z"
     },
     {
       "name": "Avaamo",
@@ -3393,7 +3423,7 @@
         "AI Meeting Notetakers",
         "Conversation Intelligence"
       ],
-      "updatedAt": "2026-12-04T17:26:24.090Z"
+      "updatedAt": "2026-12-08T03:03:25.202Z"
     },
     {
       "name": "AvonAI",
@@ -3409,6 +3439,20 @@
         "AI Agents"
       ],
       "updatedAt": "2026-11-20T02:44:47.176Z"
+    },
+    {
+      "name": "AWS Transform",
+      "url": "https://tooldirectory.ai/tools/aws-transform",
+      "visitURL": "https://aws.amazon.com/transform/",
+      "description": "AWS Transform is an agentic AI service from AWS for modernizing Windows, mainframe and VMware workloads and custom code.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Developer Tools",
+        "Coding Assistants"
+      ],
+      "updatedAt": "2026-12-13T14:28:12.246Z"
     },
     {
       "name": "Axelerate",
@@ -3449,7 +3493,7 @@
         "Workflow Automation",
         "Browser Agents"
       ],
-      "updatedAt": "2026-12-04T15:07:38.145Z"
+      "updatedAt": "2026-12-08T02:29:17.127Z"
     },
     {
       "name": "Axion Ray",
@@ -3597,7 +3641,7 @@
         "Coding Assistants",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T15:22:07.447Z"
+      "updatedAt": "2026-12-08T03:00:55.014Z"
     },
     {
       "name": "Base44",
@@ -3619,13 +3663,13 @@
       "url": "https://tooldirectory.ai/tools/basecamp",
       "visitURL": "https://basecamp.com",
       "description": "Basecamp is a calm project management tool from 37signals — to-dos, message boards, docs, and chat in one flat-fee, anti-sprawl app.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.9,
       "scoredAt": "2026-12-04",
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T17:23:41.043Z"
+      "updatedAt": "2026-12-11T13:22:02.333Z"
     },
     {
       "name": "Basepilot",
@@ -3815,7 +3859,7 @@
         "Productivity",
         "AI Presentation Makers"
       ],
-      "updatedAt": "2026-12-04T12:41:18.232Z"
+      "updatedAt": "2026-12-08T03:04:07.324Z"
     },
     {
       "name": "Bee Computer",
@@ -4080,12 +4124,12 @@
       "visitURL": "https://blackboxstocks.com/",
       "description": "Comprehensive platform for stock and options traders.",
       "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 2.7,
+      "scoredAt": "2026-12-11",
       "categories": [
         "Finance & Trading"
       ],
-      "updatedAt": "2026-11-26T13:27:34.323Z"
+      "updatedAt": "2026-12-12T23:59:22.633Z"
     },
     {
       "name": "Blaize",
@@ -4114,7 +4158,7 @@
         "AI Audio Creation",
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-04T12:45:31.357Z"
+      "updatedAt": "2026-12-13T18:44:12.055Z"
     },
     {
       "name": "Blaze",
@@ -4196,7 +4240,7 @@
         "AI Agents",
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T15:15:38.667Z"
+      "updatedAt": "2026-12-13T16:18:52.143Z"
     },
     {
       "name": "BlockSurvey",
@@ -4305,7 +4349,7 @@
         "Coding Assistants",
         "AI App Builders"
       ],
-      "updatedAt": "2026-12-04T12:39:19.399Z"
+      "updatedAt": "2026-12-13T18:43:47.332Z"
     },
     {
       "name": "Boltz",
@@ -4442,7 +4486,7 @@
       "categories": [
         "Engineering & Simulation"
       ],
-      "updatedAt": "2026-12-05T21:10:38.969Z"
+      "updatedAt": "2026-12-08T02:30:12.513Z"
     },
     {
       "name": "Botnation AI",
@@ -4521,7 +4565,7 @@
         "AI Infrastructure",
         "LLM Observability & Evals"
       ],
-      "updatedAt": "2026-12-04T14:12:22.187Z"
+      "updatedAt": "2026-12-08T02:29:59.925Z"
     },
     {
       "name": "Bramework",
@@ -4630,7 +4674,7 @@
         "BI & Analytics",
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-05T01:25:07.027Z"
+      "updatedAt": "2026-12-13T16:21:00.987Z"
     },
     {
       "name": "BrandWell",
@@ -4700,7 +4744,7 @@
         "AI Agents",
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-05T01:25:16.047Z"
+      "updatedAt": "2026-12-13T16:20:27.215Z"
     },
     {
       "name": "Brex",
@@ -5034,7 +5078,7 @@
         "LLM Gateways & Serving",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-04T15:15:42.270Z"
+      "updatedAt": "2026-12-13T16:19:22.920Z"
     },
     {
       "name": "C3 AI",
@@ -5167,7 +5211,7 @@
       "categories": [
         "NSFW"
       ],
-      "updatedAt": "2026-12-05T21:27:27.392Z"
+      "updatedAt": "2026-12-08T03:01:14.899Z"
     },
     {
       "name": "Canoe Intelligence",
@@ -5386,7 +5430,7 @@
         "AI Agents",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-05T01:31:05.320Z"
+      "updatedAt": "2026-12-13T16:20:36.963Z"
     },
     {
       "name": "Castmagic",
@@ -5642,7 +5686,7 @@
       "categories": [
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T17:11:10.060Z"
+      "updatedAt": "2026-12-08T03:03:50.842Z"
     },
     {
       "name": "Charley",
@@ -5735,7 +5779,7 @@
         "AI/ML Models",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T01:32:13.143Z"
+      "updatedAt": "2026-12-13T16:21:09.911Z"
     },
     {
       "name": "ChatGPT",
@@ -5939,7 +5983,7 @@
         "Productivity",
         "AI Presentation Makers"
       ],
-      "updatedAt": "2026-12-04T19:17:30.331Z"
+      "updatedAt": "2026-12-08T03:04:09.825Z"
     },
     {
       "name": "Cinder",
@@ -6074,7 +6118,7 @@
         "AI/ML Models",
         "Productivity"
       ],
-      "updatedAt": "2026-12-05T01:32:32.369Z"
+      "updatedAt": "2026-12-13T18:44:19.895Z"
     },
     {
       "name": "Claude Code",
@@ -6089,7 +6133,7 @@
         "AI Agents",
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-05T01:32:44.287Z"
+      "updatedAt": "2026-12-13T18:44:01.703Z"
     },
     {
       "name": "Claude Duet",
@@ -6452,7 +6496,7 @@
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T12:40:05.272Z"
+      "updatedAt": "2026-12-13T18:44:51.211Z"
     },
     {
       "name": "CodeSandbox",
@@ -6479,7 +6523,7 @@
         "HR & Job Search",
         "Education & Learning"
       ],
-      "updatedAt": "2026-12-04T16:41:22.354Z"
+      "updatedAt": "2026-12-13T16:21:17.582Z"
     },
     {
       "name": "Codvo",
@@ -6503,9 +6547,10 @@
       "editorScore": 3.9,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Customer Support",
+        "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-05T01:33:19.590Z"
+      "updatedAt": "2026-12-11T14:40:18.198Z"
     },
     {
       "name": "Coframe",
@@ -6513,12 +6558,12 @@
       "visitURL": "https://www.coframe.com/",
       "description": "AI-powered A/B testing and UX enhancement tool.",
       "pricingModel": "Freemium",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 2.6,
+      "scoredAt": "2026-12-11",
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-05T21:33:02.910Z"
+      "updatedAt": "2026-12-12T23:59:27.646Z"
     },
     {
       "name": "Cognee",
@@ -6712,7 +6757,7 @@
         "AI/ML Models",
         "LLM Observability & Evals"
       ],
-      "updatedAt": "2026-12-05T21:35:15.192Z"
+      "updatedAt": "2026-12-08T03:05:03.471Z"
     },
     {
       "name": "Comet by Perplexity",
@@ -7026,9 +7071,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Education & Learning"
+        "AI Infrastructure",
+        "Vector DBs & RAG"
       ],
-      "updatedAt": "2026-12-05T21:46:55.398Z"
+      "updatedAt": "2026-12-11T14:50:32.071Z"
     },
     {
       "name": "Continual",
@@ -7097,7 +7143,7 @@
       "categories": [
         "E-Commerce"
       ],
-      "updatedAt": "2026-12-04T17:46:17.837Z"
+      "updatedAt": "2026-12-08T03:01:38.606Z"
     },
     {
       "name": "Convey",
@@ -7124,7 +7170,7 @@
       "categories": [
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T16:40:48.422Z"
+      "updatedAt": "2026-12-08T02:30:32.719Z"
     },
     {
       "name": "CopilotKit",
@@ -7151,7 +7197,7 @@
       "categories": [
         "AI Content Writing"
       ],
-      "updatedAt": "2026-11-20T02:49:40.266Z"
+      "updatedAt": "2026-12-13T18:43:11.620Z"
     },
     {
       "name": "CopyGenius",
@@ -7343,7 +7389,7 @@
         "BI & Analytics",
         "Insurance"
       ],
-      "updatedAt": "2026-09-13T16:02:40.444Z"
+      "updatedAt": "2026-12-13T16:21:07.260Z"
     },
     {
       "name": "Coval",
@@ -7472,13 +7518,13 @@
       "url": "https://tooldirectory.ai/tools/creately-visual-collaboration-diagramming",
       "visitURL": "https://creately.com/usage/genogram-template-example/",
       "description": "Visual collaboration and diagramming platform for streamlined workflows and knowledge capture.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-08-02T12:33:51.785Z"
+      "updatedAt": "2026-12-11T14:38:59.471Z"
     },
     {
       "name": "CreateStudio",
@@ -7600,7 +7646,7 @@
         "AI Agents",
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-12-04T12:45:21.652Z"
+      "updatedAt": "2026-12-13T18:44:44.440Z"
     },
     {
       "name": "Cribl",
@@ -7653,7 +7699,7 @@
       "categories": [
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T12:47:02.863Z"
+      "updatedAt": "2026-12-08T03:03:56.453Z"
     },
     {
       "name": "CrushNights",
@@ -7666,7 +7712,7 @@
       "categories": [
         "NSFW"
       ],
-      "updatedAt": "2026-12-04T03:18:03.169Z"
+      "updatedAt": "2026-12-08T03:01:18.933Z"
     },
     {
       "name": "CrushOn.ai",
@@ -7769,13 +7815,13 @@
       "visitURL": "https://cue.im/",
       "description": "Cue is Manus's standalone personal agent app, where each agent has its own email, phone number, wallet and computer.",
       "pricingModel": "Free",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 2.7,
+      "scoredAt": "2026-12-11",
       "categories": [
         "AI Agents",
         "Productivity"
       ],
-      "updatedAt": "2026-10-31T10:30:22.512Z"
+      "updatedAt": "2026-12-12T23:59:11.559Z"
     },
     {
       "name": "CUJO AI",
@@ -7977,7 +8023,7 @@
         "Finance & Trading",
         "BI & Analytics"
       ],
-      "updatedAt": "2026-12-04T14:06:53.588Z"
+      "updatedAt": "2026-12-13T16:20:23.933Z"
     },
     {
       "name": "Dante AI",
@@ -8142,7 +8188,7 @@
         "Finance & Trading",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-04T14:01:47.682Z"
+      "updatedAt": "2026-12-13T16:20:48.934Z"
     },
     {
       "name": "DataStax",
@@ -8254,7 +8300,7 @@
         "Sales & RevOps",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T12:46:31.633Z"
+      "updatedAt": "2026-12-13T18:44:30.755Z"
     },
     {
       "name": "Decart",
@@ -8809,7 +8855,7 @@
         "Productivity",
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-04T03:18:10.269Z"
+      "updatedAt": "2026-12-13T18:43:50.810Z"
     },
     {
       "name": "Devin Desktop (formerly Windsurf)",
@@ -8934,7 +8980,7 @@
       "categories": [
         "AI App Builders"
       ],
-      "updatedAt": "2026-12-05T20:46:02.243Z"
+      "updatedAt": "2026-12-08T03:04:01.931Z"
     },
     {
       "name": "Digital First AI",
@@ -8958,9 +9004,10 @@
       "editorScore": 3.6,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Security & Governance"
+        "Security & Governance",
+        "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T19:04:44.365Z"
+      "updatedAt": "2026-12-11T14:40:14.360Z"
     },
     {
       "name": "DigitalGenius",
@@ -9136,7 +9183,7 @@
         "Legal Assistant",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T18:21:41.846Z"
+      "updatedAt": "2026-12-13T16:20:20.880Z"
     },
     {
       "name": "Domino Data Lab",
@@ -9531,7 +9578,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T16:57:52.433Z"
+      "updatedAt": "2026-12-08T02:29:36.827Z"
     },
     {
       "name": "Dyad",
@@ -9545,7 +9592,7 @@
         "AI App Builders",
         "No-Code / Low-Code"
       ],
-      "updatedAt": "2026-12-04T14:15:04.169Z"
+      "updatedAt": "2026-12-13T16:21:24.149Z"
     },
     {
       "name": "Dynatrace",
@@ -9558,7 +9605,7 @@
       "categories": [
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T12:26:09.568Z"
+      "updatedAt": "2026-12-08T03:03:54.207Z"
     },
     {
       "name": "E2B",
@@ -9588,7 +9635,7 @@
         "Finance & Trading",
         "Insurance"
       ],
-      "updatedAt": "2026-12-04T16:30:50.243Z"
+      "updatedAt": "2026-12-08T02:29:26.078Z"
     },
     {
       "name": "Easy-Peasy.AI",
@@ -9615,7 +9662,7 @@
         "HR & Job Search",
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-04T18:26:50.490Z"
+      "updatedAt": "2026-12-11T14:38:56.320Z"
     },
     {
       "name": "EbSynth",
@@ -9681,7 +9728,7 @@
       "categories": [
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-05T20:45:39.191Z"
+      "updatedAt": "2026-12-08T02:28:47.236Z"
     },
     {
       "name": "eDesk",
@@ -9769,14 +9816,14 @@
       "url": "https://tooldirectory.ai/tools/eesel-ai-document-management",
       "visitURL": "https://www.eesel.ai/",
       "description": "AI teammate that answers customer and internal questions from your help center and docs, inside your helpdesk.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": 3.7,
       "scoredAt": "2026-12-04",
       "categories": [
         "Customer Support",
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T17:50:51.159Z"
+      "updatedAt": "2026-12-11T14:38:38.605Z"
     },
     {
       "name": "eGain",
@@ -9883,7 +9930,7 @@
         "No-Code / Low-Code",
         "AI App Builders"
       ],
-      "updatedAt": "2026-12-04T12:40:31.065Z"
+      "updatedAt": "2026-12-08T03:03:42.024Z"
     },
     {
       "name": "Elephas",
@@ -9949,10 +9996,9 @@
       "editorScore": 3.9,
       "scoredAt": "2026-12-03",
       "categories": [
-        "Security & Governance",
-        "Developer Tools"
+        "Science & Research"
       ],
-      "updatedAt": "2026-12-04T12:43:11.008Z"
+      "updatedAt": "2026-12-11T14:50:28.404Z"
     },
     {
       "name": "elink.io",
@@ -10348,7 +10394,7 @@
       "categories": [
         "LLM Observability & Evals"
       ],
-      "updatedAt": "2026-12-05T21:13:25.930Z"
+      "updatedAt": "2026-12-08T02:29:29.746Z"
     },
     {
       "name": "Evolup",
@@ -10524,7 +10570,7 @@
         "AI Infrastructure",
         "Engineering & Simulation"
       ],
-      "updatedAt": "2026-12-05T01:37:45.411Z"
+      "updatedAt": "2026-12-08T03:04:21.938Z"
     },
     {
       "name": "FalkorDB",
@@ -10717,7 +10763,7 @@
         "AI/ML Models",
         "AI Presentation Makers"
       ],
-      "updatedAt": "2026-12-05T01:40:53.938Z"
+      "updatedAt": "2026-12-13T16:18:58.440Z"
     },
     {
       "name": "fenced.ai",
@@ -11007,7 +11053,7 @@
         "AI/ML Models",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-04T12:29:21.680Z"
+      "updatedAt": "2026-12-08T03:04:13.439Z"
     },
     {
       "name": "Fish Audio",
@@ -11034,7 +11080,7 @@
       "categories": [
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-04T19:17:38.837Z"
+      "updatedAt": "2026-12-08T02:30:27.448Z"
     },
     {
       "name": "Fivetran",
@@ -11208,7 +11254,7 @@
       "categories": [
         "AI/ML Models"
       ],
-      "updatedAt": "2026-09-13T16:01:14.657Z"
+      "updatedAt": "2026-12-13T16:19:36.636Z"
     },
     {
       "name": "Floworks",
@@ -11223,7 +11269,7 @@
         "Sales & RevOps",
         "AI Agents"
       ],
-      "updatedAt": "2026-11-26T02:54:33.933Z"
+      "updatedAt": "2026-12-11T13:21:51.087Z"
     },
     {
       "name": "Flowpoint",
@@ -11236,7 +11282,7 @@
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-04T17:28:45.330Z"
+      "updatedAt": "2026-12-11T13:22:13.995Z"
     },
     {
       "name": "Flowster",
@@ -11249,7 +11295,7 @@
       "categories": [
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-05T01:41:43.056Z"
+      "updatedAt": "2026-12-12T20:29:48.032Z"
     },
     {
       "name": "FluidStack",
@@ -11426,6 +11472,19 @@
         "Sales & RevOps"
       ],
       "updatedAt": "2026-12-04T17:40:42.080Z"
+    },
+    {
+      "name": "Formal",
+      "url": "https://tooldirectory.ai/tools/formal",
+      "visitURL": "https://www.formal.ai/",
+      "description": "Formal applies least-privilege access controls to AI agents and people at the network layer, with data masking.",
+      "pricingModel": "Paid",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Security & Governance"
+      ],
+      "updatedAt": "2026-12-11T14:44:47.901Z"
     },
     {
       "name": "Formic",
@@ -11807,7 +11866,7 @@
         "Voice AI",
         "Customer Support"
       ],
-      "updatedAt": "2026-12-04T14:08:53.773Z"
+      "updatedAt": "2026-12-15T03:28:23.676Z"
     },
     {
       "name": "Fuzzy AI",
@@ -11999,7 +12058,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-04T19:19:39.666Z"
+      "updatedAt": "2026-12-13T16:20:33.584Z"
     },
     {
       "name": "Genei",
@@ -12025,7 +12084,7 @@
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T17:41:25.951Z"
+      "updatedAt": "2026-12-11T13:32:16.427Z"
     },
     {
       "name": "Genmo",
@@ -12121,7 +12180,7 @@
         "Marketing & SEO",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-04T12:25:27.614Z"
+      "updatedAt": "2026-12-13T16:18:28.823Z"
     },
     {
       "name": "Ghibli AI Image Generator",
@@ -12242,7 +12301,7 @@
         "Productivity",
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-05T03:05:48.394Z"
+      "updatedAt": "2026-12-13T18:44:23.597Z"
     },
     {
       "name": "Gladia",
@@ -12551,7 +12610,7 @@
         "AI Infrastructure",
         "Education & Learning"
       ],
-      "updatedAt": "2026-12-04T03:17:23.615Z"
+      "updatedAt": "2026-12-13T16:19:56.223Z"
     },
     {
       "name": "Google Flow",
@@ -12578,7 +12637,7 @@
         "Music Creation",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T14:10:29.060Z"
+      "updatedAt": "2026-12-08T03:02:46.542Z"
     },
     {
       "name": "Google Stitch",
@@ -12620,7 +12679,7 @@
         "Video Creation",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T03:11:33.381Z"
+      "updatedAt": "2026-12-13T18:44:36.929Z"
     },
     {
       "name": "Goose",
@@ -12675,7 +12734,7 @@
         "Voice AI",
         "Customer Support"
       ],
-      "updatedAt": "2026-12-05T20:56:15.646Z"
+      "updatedAt": "2026-12-11T13:21:47.302Z"
     },
     {
       "name": "GoToMarket-AI",
@@ -12728,7 +12787,7 @@
         "Productivity",
         "BI & Analytics"
       ],
-      "updatedAt": "2026-12-04T15:10:29.243Z"
+      "updatedAt": "2026-12-13T16:20:30.934Z"
     },
     {
       "name": "GPTinf",
@@ -12809,7 +12868,7 @@
       "categories": [
         "AI Meeting Notetakers"
       ],
-      "updatedAt": "2026-12-05T20:55:05.620Z"
+      "updatedAt": "2026-12-08T03:03:59.043Z"
     },
     {
       "name": "Graip.AI",
@@ -12820,9 +12879,10 @@
       "editorScore": 4,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Workflow Automation",
+        "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-04T20:24:34.989Z"
+      "updatedAt": "2026-12-11T14:40:38.376Z"
     },
     {
       "name": "Grammarly",
@@ -12867,7 +12927,7 @@
         "Conversation Intelligence",
         "AI Meeting Notetakers"
       ],
-      "updatedAt": "2026-12-04T12:46:10.781Z"
+      "updatedAt": "2026-12-13T18:43:36.702Z"
     },
     {
       "name": "Grantable",
@@ -13197,7 +13257,7 @@
         "AI Art & Image Creation",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T03:14:34.101Z"
+      "updatedAt": "2026-12-13T16:19:50.640Z"
     },
     {
       "name": "Hadrius",
@@ -13238,7 +13298,7 @@
         "Video Creation",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-05T01:53:59.690Z"
+      "updatedAt": "2026-12-13T18:43:54.553Z"
     },
     {
       "name": "Hall",
@@ -13387,7 +13447,7 @@
       "categories": [
         "Legal Assistant"
       ],
-      "updatedAt": "2026-12-04T12:27:52.050Z"
+      "updatedAt": "2026-12-08T03:05:16.373Z"
     },
     {
       "name": "HASH",
@@ -13426,7 +13486,7 @@
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T17:41:48.766Z"
+      "updatedAt": "2026-12-11T13:32:21.923Z"
     },
     {
       "name": "Haystacks AI",
@@ -13618,6 +13678,20 @@
         "NSFW"
       ],
       "updatedAt": "2026-11-26T02:59:44.954Z"
+    },
+    {
+      "name": "Hercules",
+      "url": "https://tooldirectory.ai/tools/hercules",
+      "visitURL": "https://hercules.app/",
+      "description": "Hercules is an AI app builder where businesses describe a CRM or ERP in chat, and it hosts and secures the result.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "AI App Builders",
+        "No-Code / Low-Code"
+      ],
+      "updatedAt": "2026-12-11T14:44:57.940Z"
     },
     {
       "name": "Hex",
@@ -13982,7 +14056,7 @@
       "categories": [
         "Real Estate"
       ],
-      "updatedAt": "2026-12-04T19:07:59.499Z"
+      "updatedAt": "2026-12-08T03:01:31.031Z"
     },
     {
       "name": "Hone",
@@ -14241,7 +14315,7 @@
       "categories": [
         "HR & Job Search"
       ],
-      "updatedAt": "2026-12-04T17:20:15.788Z"
+      "updatedAt": "2026-12-08T03:03:34.757Z"
     },
     {
       "name": "Hunyuan Image",
@@ -14321,7 +14395,7 @@
       "categories": [
         "Real Estate"
       ],
-      "updatedAt": "2026-12-04T19:05:00.208Z"
+      "updatedAt": "2026-12-08T03:01:34.059Z"
     },
     {
       "name": "Hyperbound",
@@ -14421,7 +14495,7 @@
       "categories": [
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-04T18:22:13.641Z"
+      "updatedAt": "2026-12-10T04:18:00.747Z"
     },
     {
       "name": "Iambic AI",
@@ -14500,7 +14574,7 @@
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T12:35:26.927Z"
+      "updatedAt": "2026-12-13T18:43:24.712Z"
     },
     {
       "name": "iGirl",
@@ -14783,7 +14857,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T17:51:00.053Z"
+      "updatedAt": "2026-12-11T14:38:41.853Z"
     },
     {
       "name": "Inner AI",
@@ -14894,7 +14968,7 @@
         "Insurance",
         "Automotive"
       ],
-      "updatedAt": "2026-12-04T14:00:47.846Z"
+      "updatedAt": "2026-12-08T03:04:46.901Z"
     },
     {
       "name": "Instabase",
@@ -15069,7 +15143,7 @@
       "categories": [
         "Gaming & 3D Modeling"
       ],
-      "updatedAt": "2026-12-04T16:51:10.888Z"
+      "updatedAt": "2026-12-08T02:29:03.937Z"
     },
     {
       "name": "Ion",
@@ -15173,7 +15247,7 @@
       "categories": [
         "Legal Assistant"
       ],
-      "updatedAt": "2026-12-05T01:57:10.919Z"
+      "updatedAt": "2026-12-13T16:20:40.378Z"
     },
     {
       "name": "Ivy.ai",
@@ -15362,9 +15436,10 @@
       "editorScore": 3.8,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Developer Tools"
+        "Security & Governance",
+        "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-05T01:57:31.466Z"
+      "updatedAt": "2026-12-11T14:39:57.566Z"
     },
     {
       "name": "Jigso",
@@ -15433,7 +15508,7 @@
       "categories": [
         "HR & Job Search"
       ],
-      "updatedAt": "2026-12-04T19:10:51.350Z"
+      "updatedAt": "2026-12-08T03:03:39.055Z"
     },
     {
       "name": "Jobscan",
@@ -15460,20 +15535,20 @@
         "Productivity",
         "Customer Support"
       ],
-      "updatedAt": "2026-12-06T21:24:58.583Z"
+      "updatedAt": "2026-12-13T16:18:21.394Z"
     },
     {
       "name": "Journey",
       "url": "https://tooldirectory.ai/tools/journey-interactive-storytelling-platform",
       "visitURL": "https://www.journey.io/",
       "description": "Turns a deck, memo, video or calendar link into one shareable page per reader, with open and return tracking. Works inside Claude.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-05T23:48:10.669Z"
+      "updatedAt": "2026-12-13T18:51:24.759Z"
     },
     {
       "name": "Joy by Indiegoodies",
@@ -15529,7 +15604,7 @@
         "Gaming & 3D Modeling",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-11-28T09:12:32.614Z"
+      "updatedAt": "2026-12-09T10:11:29.963Z"
     },
     {
       "name": "Julius AI",
@@ -15620,9 +15695,9 @@
       "editorScore": 3.8,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Workflow Automation"
+        "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T18:20:24.848Z"
+      "updatedAt": "2026-12-11T14:40:22.300Z"
     },
     {
       "name": "Kaedim",
@@ -15661,7 +15736,7 @@
       "categories": [
         "Science & Research"
       ],
-      "updatedAt": "2026-12-05T01:58:01.592Z"
+      "updatedAt": "2026-12-08T03:02:22.919Z"
     },
     {
       "name": "Kagi",
@@ -15986,7 +16061,7 @@
       "categories": [
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-04T17:12:28.422Z"
+      "updatedAt": "2026-12-08T02:30:44.658Z"
     },
     {
       "name": "Kira Systems",
@@ -16095,7 +16170,7 @@
         "Video Creation",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T12:48:30.848Z"
+      "updatedAt": "2026-12-13T18:43:32.737Z"
     },
     {
       "name": "Klu",
@@ -16317,7 +16392,7 @@
         "Conversation Intelligence",
         "AI Meeting Notetakers"
       ],
-      "updatedAt": "2026-12-04T12:40:26.539Z"
+      "updatedAt": "2026-12-13T18:44:47.795Z"
     },
     {
       "name": "KrispCall",
@@ -16401,7 +16476,7 @@
         "AI Agents",
         "Productivity"
       ],
-      "updatedAt": "2026-12-05T03:06:26.628Z"
+      "updatedAt": "2026-12-13T16:19:53.651Z"
     },
     {
       "name": "Labelbox",
@@ -16561,7 +16636,7 @@
       "categories": [
         "Music Creation"
       ],
-      "updatedAt": "2026-12-05T03:06:47.044Z"
+      "updatedAt": "2026-12-08T03:02:52.511Z"
     },
     {
       "name": "LangChain",
@@ -16617,7 +16692,7 @@
         "AI Infrastructure",
         "LLM Observability & Evals"
       ],
-      "updatedAt": "2026-12-04T12:26:33.350Z"
+      "updatedAt": "2026-12-08T03:05:06.551Z"
     },
     {
       "name": "LanguageTool",
@@ -16631,7 +16706,7 @@
         "AI Content Writing",
         "Productivity"
       ],
-      "updatedAt": "2026-11-25T22:18:37.748Z"
+      "updatedAt": "2026-12-13T16:21:21.271Z"
     },
     {
       "name": "Lantern",
@@ -16655,9 +16730,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Sales & RevOps"
+        "Sales & RevOps",
+        "Marketing & SEO"
       ],
-      "updatedAt": "2026-11-26T17:14:07.263Z"
+      "updatedAt": "2026-12-13T19:07:36.622Z"
     },
     {
       "name": "Lassie",
@@ -16775,7 +16851,7 @@
       "categories": [
         "Legal Assistant"
       ],
-      "updatedAt": "2026-12-04T17:29:12.564Z"
+      "updatedAt": "2026-12-13T16:21:14.479Z"
     },
     {
       "name": "Laxis",
@@ -16854,10 +16930,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Productivity",
+        "Legal Assistant",
         "AI Agents"
       ],
-      "updatedAt": "2026-11-25T22:27:05.727Z"
+      "updatedAt": "2026-12-11T14:40:02.446Z"
     },
     {
       "name": "LeapXpert",
@@ -17032,7 +17108,7 @@
         "Insurance",
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T20:24:09.812Z"
+      "updatedAt": "2026-12-08T02:30:08.703Z"
     },
     {
       "name": "Lemonaide Music",
@@ -17183,7 +17259,7 @@
         "Sales & RevOps",
         "AI SDRs"
       ],
-      "updatedAt": "2026-12-04T19:17:54.434Z"
+      "updatedAt": "2026-12-08T03:02:06.430Z"
     },
     {
       "name": "Level AI",
@@ -17225,7 +17301,7 @@
         "Legal Assistant",
         "BI & Analytics"
       ],
-      "updatedAt": "2026-12-05T02:10:34.005Z"
+      "updatedAt": "2026-12-13T16:20:55.488Z"
     },
     {
       "name": "Lexica",
@@ -17323,14 +17399,14 @@
       "name": "Lilt",
       "url": "https://tooldirectory.ai/tools/lilt-ai-translation-platform",
       "visitURL": "https://lilt.com/",
-      "description": "AI-powered translation platform with custom models for 100+ languages, integrating seamlessly with over 60 business systems.",
+      "description": "Enterprise translation platform that combines AI agents with human-expert verification and connects to 100+ business systems and LLMs through API and MCP.",
       "pricingModel": "Paid",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Education & Learning"
       ],
-      "updatedAt": "2026-11-26T17:10:35.850Z"
+      "updatedAt": "2026-12-10T18:07:52.498Z"
     },
     {
       "name": "Lily AI",
@@ -17350,13 +17426,13 @@
       "url": "https://tooldirectory.ai/tools/limewire",
       "visitURL": "https://limewire.com/",
       "description": "LimeWire is a browser-based file sharing service for uploading, editing and sharing files of any size, with AI tools for images, video and documents.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.1,
       "scoredAt": "2026-12-04",
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-05T23:43:39.419Z"
+      "updatedAt": "2026-12-13T18:51:37.323Z"
     },
     {
       "name": "Limina",
@@ -17602,7 +17678,7 @@
       "categories": [
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-05T02:11:51.455Z"
+      "updatedAt": "2026-12-13T18:43:12.032Z"
     },
     {
       "name": "LlamaIndex",
@@ -17631,7 +17707,7 @@
         "LLM Gateways & Serving",
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-12-04T03:16:41.603Z"
+      "updatedAt": "2026-12-08T03:04:15.646Z"
     },
     {
       "name": "Locofy",
@@ -17806,7 +17882,7 @@
         "Coding Assistants",
         "AI App Builders"
       ],
-      "updatedAt": "2026-12-04T03:15:41.359Z"
+      "updatedAt": "2026-12-13T18:43:43.828Z"
     },
     {
       "name": "Lovart",
@@ -18378,7 +18454,7 @@
         "Productivity",
         "AI Content Writing"
       ],
-      "updatedAt": "2026-12-04T18:26:42.439Z"
+      "updatedAt": "2026-12-13T16:20:52.084Z"
     },
     {
       "name": "Make",
@@ -18476,7 +18552,7 @@
         "Workflow Automation",
         "Browser Agents"
       ],
-      "updatedAt": "2026-12-04T20:23:59.041Z"
+      "updatedAt": "2026-12-13T18:43:39.722Z"
     },
     {
       "name": "Manychat",
@@ -18579,13 +18655,13 @@
       "url": "https://tooldirectory.ai/tools/markopolo-ecommerce-growth-platform",
       "visitURL": "https://www.markopolo.ai/",
       "description": "eCommerce growth platform optimizing cross-device marketing.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.1,
       "scoredAt": "2026-12-04",
       "categories": [
         "E-Commerce"
       ],
-      "updatedAt": "2026-12-04T16:58:44.245Z"
+      "updatedAt": "2026-12-11T13:21:38.361Z"
     },
     {
       "name": "Marqo",
@@ -18648,14 +18724,14 @@
       "url": "https://tooldirectory.ai/tools/mastra",
       "visitURL": "https://mastra.ai",
       "description": "TypeScript-native agent framework from the team behind Gatsby — workflows, memory, RAG, evals.",
-      "pricingModel": "Free",
+      "pricingModel": "Freemium",
       "editorScore": 4.2,
       "scoredAt": "2026-12-04",
       "categories": [
         "Developer Tools",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T17:22:30.830Z"
+      "updatedAt": "2026-12-11T13:21:58.453Z"
     },
     {
       "name": "Mathpix",
@@ -18801,7 +18877,7 @@
       "categories": [
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-05T02:16:45.392Z"
+      "updatedAt": "2026-12-08T03:04:36.702Z"
     },
     {
       "name": "MEE6",
@@ -18815,7 +18891,7 @@
         "Social Media Management",
         "Workflow Automation"
       ],
-      "updatedAt": "2026-12-04T14:06:24.038Z"
+      "updatedAt": "2026-12-13T16:19:12.073Z"
     },
     {
       "name": "Meet Millie",
@@ -18843,7 +18919,7 @@
         "Conversation Intelligence",
         "AI Meeting Notetakers"
       ],
-      "updatedAt": "2026-12-04T16:52:00.386Z"
+      "updatedAt": "2026-12-08T03:03:27.954Z"
     },
     {
       "name": "Melius",
@@ -18928,7 +19004,7 @@
         "E-Commerce",
         "No-Code / Low-Code"
       ],
-      "updatedAt": "2026-12-05T20:45:01.008Z"
+      "updatedAt": "2026-12-08T03:01:45.833Z"
     },
     {
       "name": "Memora Health",
@@ -19051,7 +19127,7 @@
         "Gaming & 3D Modeling",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T12:43:15.557Z"
+      "updatedAt": "2026-12-08T03:04:59.437Z"
     },
     {
       "name": "Meta AI",
@@ -19203,6 +19279,20 @@
       "updatedAt": "2026-12-05T21:34:46.410Z"
     },
     {
+      "name": "Microsoft Copilot Studio",
+      "url": "https://tooldirectory.ai/tools/microsoft-copilot-studio",
+      "visitURL": "https://copilotstudio.microsoft.com/",
+      "description": "Microsoft Copilot Studio is a low-code tool for building and publishing AI agents, with connectors and Copilot Credit billing.",
+      "pricingModel": "Free Trial",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "AI Agents",
+        "No-Code / Low-Code"
+      ],
+      "updatedAt": "2026-12-13T14:19:38.228Z"
+    },
+    {
       "name": "Microsoft Designer",
       "url": "https://tooldirectory.ai/tools/microsoft-designer-ai-graphic-tool",
       "visitURL": "https://designer.microsoft.com/",
@@ -19241,7 +19331,7 @@
         "Productivity",
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-05T02:17:40.275Z"
+      "updatedAt": "2026-12-13T16:19:26.673Z"
     },
     {
       "name": "Midjourney",
@@ -19261,14 +19351,14 @@
       "url": "https://tooldirectory.ai/tools/migma-ai",
       "visitURL": "https://migma.ai/",
       "description": "Migma AI turns a prompt into on-brand email campaigns, flows, segments, and scheduling — a prompt-to-campaign email marketing platform.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": 3.7,
       "scoredAt": "2026-12-04",
       "categories": [
         "Marketing & SEO",
         "AI Content Writing"
       ],
-      "updatedAt": "2026-12-04T17:25:27.103Z"
+      "updatedAt": "2026-12-11T14:40:50.046Z"
     },
     {
       "name": "Milvus",
@@ -19303,13 +19393,14 @@
       "url": "https://tooldirectory.ai/tools/minded",
       "visitURL": "https://www.minded.com/",
       "description": "AI agent that finds its own work across finance, sales, HR, operations and support, and learns tasks by demonstration.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.7,
       "scoredAt": "2026-12-04",
       "categories": [
+        "AI Agents",
         "Customer Support"
       ],
-      "updatedAt": "2026-12-05T23:48:06.887Z"
+      "updatedAt": "2026-12-13T18:51:28.833Z"
     },
     {
       "name": "Mindflow",
@@ -19479,13 +19570,13 @@
       "url": "https://tooldirectory.ai/tools/ai-enhanced-documentation-platform",
       "visitURL": "https://mintlify.com/",
       "description": "Platform for creating beautiful, AI-enabled documentation optimized for user engagement.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.7,
       "scoredAt": "2026-12-04",
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T17:43:23.652Z"
+      "updatedAt": "2026-12-11T14:38:30.923Z"
     },
     {
       "name": "Miora",
@@ -19584,7 +19675,7 @@
         "NSFW",
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-05T21:33:07.761Z"
+      "updatedAt": "2026-12-11T20:09:52.195Z"
     },
     {
       "name": "Mithril",
@@ -19664,7 +19755,7 @@
       "categories": [
         "Automotive"
       ],
-      "updatedAt": "2026-12-04T12:24:18.247Z"
+      "updatedAt": "2026-12-08T02:29:39.918Z"
     },
     {
       "name": "MockTalk",
@@ -19759,7 +19850,7 @@
         "Gaming & 3D Modeling",
         "Voice AI"
       ],
-      "updatedAt": "2026-12-05T21:09:53.622Z"
+      "updatedAt": "2026-12-13T18:51:56.060Z"
     },
     {
       "name": "Moises",
@@ -19903,12 +19994,12 @@
       "visitURL": "https://www.monitaur.ai/",
       "description": "AI Governance software that provides a complete risk management solution for AI lifecycle.",
       "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 3.1,
+      "scoredAt": "2026-12-11",
       "categories": [
         "Security & Governance"
       ],
-      "updatedAt": "2026-11-26T04:19:54.151Z"
+      "updatedAt": "2026-12-12T23:59:32.144Z"
     },
     {
       "name": "Monolith AI",
@@ -19993,20 +20084,6 @@
         "AI/ML Models"
       ],
       "updatedAt": "2026-12-04T14:01:00.436Z"
-    },
-    {
-      "name": "Morise.ai",
-      "url": "https://tooldirectory.ai/tools/morise-ai-youtube-content-tools",
-      "visitURL": "https://tubemagic.com/",
-      "description": "An efficient toolbox for YouTube creators, enhancing content creation with AI.",
-      "pricingModel": "Paid",
-      "editorScore": 3.3,
-      "scoredAt": "2026-12-04",
-      "categories": [
-        "Video Creation",
-        "Social Media Management"
-      ],
-      "updatedAt": "2026-12-04T17:41:01.957Z"
     },
     {
       "name": "Morning Consult",
@@ -20203,16 +20280,15 @@
       "name": "Multiverse Computing",
       "url": "https://tooldirectory.ai/tools/multiverse-computing",
       "visitURL": "https://www.multiversecomputing.com",
-      "description": "Multiverse Computing builds quantum + quantum-inspired AI software for finance, energy, and life sciences. $215M Series B; one of the largest quantum AI ro",
+      "description": "Compressed AI models via its CompactifAI API and private deployment, plus quantum-inspired optimization software. Series C targeting up to $570M.",
       "pricingModel": "Paid",
       "editorScore": 4,
       "scoredAt": "2026-12-04",
       "categories": [
         "AI/ML Models",
-        "Science & Research",
-        "Engineering & Simulation"
+        "Science & Research"
       ],
-      "updatedAt": "2026-12-04T19:12:52.274Z"
+      "updatedAt": "2026-12-11T14:40:34.401Z"
     },
     {
       "name": "Munch",
@@ -20292,9 +20368,9 @@
       "editorScore": 3.6,
       "scoredAt": "2026-12-04",
       "categories": [
-        "Marketing & SEO"
+        "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-05T23:42:41.232Z"
+      "updatedAt": "2026-12-13T18:51:02.281Z"
     },
     {
       "name": "My AskAI",
@@ -20544,7 +20620,7 @@
         "AI Infrastructure",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-04T12:31:41.973Z"
+      "updatedAt": "2026-12-13T18:22:48.345Z"
     },
     {
       "name": "Nebuly",
@@ -20555,9 +20631,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "AI Infrastructure"
+        "AI Infrastructure",
+        "BI & Analytics"
       ],
-      "updatedAt": "2026-11-26T17:05:15.905Z"
+      "updatedAt": "2026-12-13T18:52:26.124Z"
     },
     {
       "name": "Nectar AI",
@@ -20689,13 +20766,13 @@
       "url": "https://tooldirectory.ai/tools/netus-ai-advanced-paraphrasing",
       "visitURL": "https://netus.ai",
       "description": "Advanced paraphrasing tool with AI detection bypass capabilities.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 3.3,
       "scoredAt": "2026-12-04",
       "categories": [
         "AI Content Writing"
       ],
-      "updatedAt": "2026-12-04T17:42:36.544Z"
+      "updatedAt": "2026-12-11T13:32:30.921Z"
     },
     {
       "name": "Network Optix",
@@ -20790,7 +20867,7 @@
         "AI Content Writing",
         "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-05T04:10:55.937Z"
+      "updatedAt": "2026-12-08T03:03:08.211Z"
     },
     {
       "name": "NewCore",
@@ -21258,7 +21335,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-05T02:28:12.139Z"
+      "updatedAt": "2026-12-08T03:04:43.648Z"
     },
     {
       "name": "Numeric",
@@ -21377,7 +21454,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T16:55:30.488Z"
+      "updatedAt": "2026-12-08T03:04:40.216Z"
     },
     {
       "name": "Ocrolus",
@@ -21485,7 +21562,7 @@
         "AI Infrastructure",
         "LLM Gateways & Serving"
       ],
-      "updatedAt": "2026-12-05T00:02:50.646Z"
+      "updatedAt": "2026-12-08T02:30:20.263Z"
     },
     {
       "name": "Omilia",
@@ -21524,7 +21601,7 @@
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-04T17:28:34.225Z"
+      "updatedAt": "2026-12-13T16:18:36.753Z"
     },
     {
       "name": "OneReach.ai",
@@ -21636,7 +21713,7 @@
         "Productivity",
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-05T00:03:28.321Z"
+      "updatedAt": "2026-12-13T18:43:58.651Z"
     },
     {
       "name": "OpenAI Dots",
@@ -21832,7 +21909,20 @@
         "Browser Agents",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T03:08:27.363Z"
+      "updatedAt": "2026-12-08T03:05:09.217Z"
+    },
+    {
+      "name": "Operator by Concept",
+      "url": "https://tooldirectory.ai/tools/concept-operator",
+      "visitURL": "https://concept.dev/",
+      "description": "Operator by Concept is an AI agent a company hires for a role, with its own email account. Access is by request.",
+      "pricingModel": "Paid",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "AI Agents"
+      ],
+      "updatedAt": "2026-12-11T14:46:07.137Z"
     },
     {
       "name": "OpExams",
@@ -21920,13 +22010,13 @@
       "visitURL": "https://useorigin.com/",
       "description": "Origin is an all-in-one AI personal-finance app for budgeting, investment and net-worth tracking, and money questions answered by an AI advisor.",
       "pricingModel": "Free Trial",
-      "editorScore": null,
-      "scoredAt": null,
+      "editorScore": 3,
+      "scoredAt": "2026-12-11",
       "categories": [
         "Finance & Trading",
         "Productivity"
       ],
-      "updatedAt": "2026-08-09T11:39:03.833Z"
+      "updatedAt": "2026-12-12T23:59:17.409Z"
     },
     {
       "name": "Originality",
@@ -22090,7 +22180,7 @@
         "Fitness & Lifestyle",
         "Healthcare"
       ],
-      "updatedAt": "2026-12-04T12:36:00.746Z"
+      "updatedAt": "2026-12-08T03:04:34.623Z"
     },
     {
       "name": "Outerbounds",
@@ -22118,7 +22208,7 @@
         "Sales & RevOps",
         "AI SDRs"
       ],
-      "updatedAt": "2026-12-05T04:14:28.061Z"
+      "updatedAt": "2026-12-08T03:01:59.266Z"
     },
     {
       "name": "Outranking",
@@ -22145,7 +22235,7 @@
       "categories": [
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-05T00:02:10.720Z"
+      "updatedAt": "2026-12-13T18:23:05.743Z"
     },
     {
       "name": "Outset",
@@ -22156,11 +22246,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Customer Support",
         "AI Agents",
         "BI & Analytics"
       ],
-      "updatedAt": "2026-12-05T02:29:38.291Z"
+      "updatedAt": "2026-12-11T14:40:29.585Z"
     },
     {
       "name": "OutSystems",
@@ -22387,7 +22476,7 @@
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T17:47:42.657Z"
+      "updatedAt": "2026-12-11T13:49:45.096Z"
     },
     {
       "name": "PandaDoc",
@@ -22765,21 +22854,6 @@
       "updatedAt": "2026-12-04T16:34:46.336Z"
     },
     {
-      "name": "Pay-i",
-      "url": "https://tooldirectory.ai/tools/pay-i",
-      "visitURL": "https://ascerta.com/",
-      "description": "Pay-i is the AI cost observability and governance platform tracking spend across OpenAI, Anthropic, Google, and self-hosted models. Khosla Ventures-backed.",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "AI Infrastructure",
-        "BI & Analytics",
-        "LLM Observability & Evals"
-      ],
-      "updatedAt": "2026-09-25T18:23:24.350Z"
-    },
-    {
       "name": "Payload CMS",
       "url": "https://tooldirectory.ai/tools/payload-headless-cms",
       "visitURL": "https://payloadcms.com/",
@@ -23004,7 +23078,7 @@
         "Video Creation",
         "AI Audio Creation"
       ],
-      "updatedAt": "2026-12-04T16:41:18.866Z"
+      "updatedAt": "2026-12-13T16:20:57.686Z"
     },
     {
       "name": "Persona AI",
@@ -23169,7 +23243,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-04T19:19:34.873Z"
+      "updatedAt": "2026-12-13T16:19:16.136Z"
     },
     {
       "name": "Photomath",
@@ -23195,7 +23269,7 @@
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-05T20:35:46.185Z"
+      "updatedAt": "2026-12-11T13:22:05.787Z"
     },
     {
       "name": "PhotoRoom",
@@ -23277,7 +23351,7 @@
       "categories": [
         "Video Creation"
       ],
-      "updatedAt": "2026-11-13T19:40:15.494Z"
+      "updatedAt": "2026-12-13T19:40:09.301Z"
     },
     {
       "name": "Pickaxe",
@@ -23290,7 +23364,7 @@
       "categories": [
         "No-Code / Low-Code"
       ],
-      "updatedAt": "2026-12-05T03:09:01.545Z"
+      "updatedAt": "2026-12-11T13:49:39.803Z"
     },
     {
       "name": "Pickle",
@@ -23542,7 +23616,7 @@
         "Productivity",
         "AI Presentation Makers"
       ],
-      "updatedAt": "2026-12-04T15:23:25.296Z"
+      "updatedAt": "2026-12-08T03:04:04.037Z"
     },
     {
       "name": "PitchMonster",
@@ -23583,7 +23657,7 @@
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-11-14T09:19:42.993Z"
+      "updatedAt": "2026-12-14T09:19:11.732Z"
     },
     {
       "name": "PixelBin.io",
@@ -23636,7 +23710,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "updatedAt": "2026-12-04T14:11:41.030Z"
+      "updatedAt": "2026-12-13T16:19:01.941Z"
     },
     {
       "name": "Pixop",
@@ -23697,13 +23771,13 @@
       "url": "https://tooldirectory.ai/tools/planner-5d-ai-interior-design-tools",
       "visitURL": "https://planner5d.com/use/ai-interior-design",
       "description": "AI-powered interior design tools for creating lifelike 3D models and designs",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": 4.1,
       "scoredAt": "2026-12-04",
       "categories": [
         "Real Estate"
       ],
-      "updatedAt": "2026-12-04T16:50:48.369Z"
+      "updatedAt": "2026-12-13T18:22:38.901Z"
     },
     {
       "name": "Plask",
@@ -23745,7 +23819,7 @@
         "AI App Builders",
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T15:23:50.213Z"
+      "updatedAt": "2026-12-13T16:20:44.747Z"
     },
     {
       "name": "playground ai",
@@ -23834,14 +23908,14 @@
       "url": "https://tooldirectory.ai/tools/podcastor-ai",
       "visitURL": "https://podcastor.ai/",
       "description": "PodcastorAI turns documents, PDFs, URLs, or notes into studio-quality audio and video podcasts hosted by customizable AI avatars, including your AI twin.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": 3.4,
       "scoredAt": "2026-12-04",
       "categories": [
         "Video Creation",
         "AI Audio Creation"
       ],
-      "updatedAt": "2026-12-05T02:31:17.892Z"
+      "updatedAt": "2026-12-11T14:38:52.719Z"
     },
     {
       "name": "Podsqueeze",
@@ -23896,7 +23970,7 @@
         "AI Infrastructure",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T17:10:42.754Z"
+      "updatedAt": "2026-12-13T16:19:46.963Z"
     },
     {
       "name": "PolyAI",
@@ -23923,7 +23997,7 @@
       "categories": [
         "AI/ML Models"
       ],
-      "updatedAt": "2026-09-13T16:01:07.846Z"
+      "updatedAt": "2026-12-13T16:19:30.357Z"
     },
     {
       "name": "Polymer",
@@ -24168,7 +24242,7 @@
         "Productivity",
         "AI Presentation Makers"
       ],
-      "updatedAt": "2026-12-05T21:11:36.666Z"
+      "updatedAt": "2026-12-13T16:18:24.051Z"
     },
     {
       "name": "Prime Intellect",
@@ -24237,7 +24311,7 @@
         "Sales & RevOps",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T19:19:48.173Z"
+      "updatedAt": "2026-12-13T16:21:03.583Z"
     },
     {
       "name": "Product Monkey AI",
@@ -24319,6 +24393,20 @@
       "updatedAt": "2026-12-05T21:27:42.593Z"
     },
     {
+      "name": "Promptfoo",
+      "url": "https://tooldirectory.ai/tools/promptfoo",
+      "visitURL": "https://www.promptfoo.dev/",
+      "description": "Promptfoo is an open-source tool for testing and red-teaming LLM applications, with evals, guardrails and an MCP proxy.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "LLM Observability & Evals",
+        "Security & Governance"
+      ],
+      "updatedAt": "2026-12-13T14:23:27.515Z"
+    },
+    {
       "name": "PromptQL",
       "url": "https://tooldirectory.ai/tools/prompt-ql",
       "visitURL": "https://promptql.io/",
@@ -24332,6 +24420,19 @@
         "AI Agents"
       ],
       "updatedAt": "2026-12-04T17:28:40.946Z"
+    },
+    {
+      "name": "Proof of Human (formerly Roundtable)",
+      "url": "https://tooldirectory.ai/tools/roundtable-ai-survey-data-cleaning",
+      "visitURL": "https://poh.org/",
+      "description": "Optimize Survey Data Quality with Roundtable",
+      "pricingModel": "Paid",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "Customer Support"
+      ],
+      "updatedAt": "2026-12-13T19:10:16.347Z"
     },
     {
       "name": "Prophet Security",
@@ -24425,7 +24526,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T17:30:16.546Z"
+      "updatedAt": "2026-12-08T02:29:07.553Z"
     },
     {
       "name": "PulseMCP",
@@ -24537,7 +24638,7 @@
       "updatedAt": "2026-12-04T12:42:48.902Z"
     },
     {
-      "name": "Qlik AutoML",
+      "name": "Qlik Predict (formerly Qlik AutoML)",
       "url": "https://tooldirectory.ai/tools/qlik-automl-predictive-analytics",
       "visitURL": "https://www.qlik.com/us/products/qlik-predict",
       "description": "No-code, automated machine learning for analytics teams to generate models and make predictions.",
@@ -24547,7 +24648,7 @@
       "categories": [
         "BI & Analytics"
       ],
-      "updatedAt": "2026-11-26T13:34:41.976Z"
+      "updatedAt": "2026-12-11T14:41:06.405Z"
     },
     {
       "name": "Qlip",
@@ -24913,6 +25014,19 @@
       "updatedAt": "2026-05-18T21:55:09.232Z"
     },
     {
+      "name": "Raindrop",
+      "url": "https://tooldirectory.ai/tools/raindrop-ai",
+      "visitURL": "https://www.raindrop.ai/",
+      "description": "Raindrop monitors AI agents in production, groups recurring failures into issues and tests agent changes against real traffic.",
+      "pricingModel": "Freemium",
+      "editorScore": null,
+      "scoredAt": null,
+      "categories": [
+        "LLM Observability & Evals"
+      ],
+      "updatedAt": "2026-12-11T14:45:17.877Z"
+    },
+    {
       "name": "Ramp",
       "url": "https://tooldirectory.ai/tools/ramp",
       "visitURL": "https://ramp.com",
@@ -24959,14 +25073,14 @@
       "url": "https://tooldirectory.ai/tools/rankscale",
       "visitURL": "https://rankscale.ai",
       "description": "Rankscale tracks brand visibility across 17+ AI engines including Mistral, Grok, and DeepSeek, with GEO site audits and credit-based pricing from $20.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": 3.5,
       "scoredAt": "2026-12-04",
       "categories": [
         "Marketing & SEO",
         "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-05T03:09:15.074Z"
+      "updatedAt": "2026-12-11T13:22:10.072Z"
     },
     {
       "name": "RapidMiner",
@@ -25072,7 +25186,7 @@
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T12:26:54.943Z"
+      "updatedAt": "2026-12-13T18:44:16.248Z"
     },
     {
       "name": "re:tune",
@@ -25208,7 +25322,7 @@
       "categories": [
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-04T12:24:44.485Z"
+      "updatedAt": "2026-12-13T18:43:18.206Z"
     },
     {
       "name": "RecurPost",
@@ -25391,7 +25505,7 @@
         "Real Estate",
         "AI Art & Image Creation"
       ],
-      "updatedAt": "2026-12-05T02:32:50.615Z"
+      "updatedAt": "2026-12-13T16:19:40.323Z"
     },
     {
       "name": "Reindeer",
@@ -25454,13 +25568,13 @@
       "url": "https://tooldirectory.ai/tools/relume-library",
       "visitURL": "https://www.relume.ai/",
       "description": "Relume is an AI website builder for simple marketing sites: turn a site, document or notes into a published site, with export to Figma, Webflow or React.",
-      "pricingModel": "Free Trial",
+      "pricingModel": "Freemium",
       "editorScore": 3.7,
       "scoredAt": "2026-12-03",
       "categories": [
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-05T23:41:50.032Z"
+      "updatedAt": "2026-12-13T18:51:33.446Z"
     },
     {
       "name": "Remail",
@@ -25649,10 +25763,9 @@
       "editorScore": 4,
       "scoredAt": "2026-12-04",
       "categories": [
-        "AI Audio Creation",
         "Security & Governance"
       ],
-      "updatedAt": "2026-12-05T23:47:55.633Z"
+      "updatedAt": "2026-12-13T18:50:45.876Z"
     },
     {
       "name": "Resistant AI",
@@ -25693,7 +25806,7 @@
         "LLM Gateways & Serving",
         "LLM Observability & Evals"
       ],
-      "updatedAt": "2026-12-05T20:54:58.728Z"
+      "updatedAt": "2026-12-08T02:29:56.129Z"
     },
     {
       "name": "Respond.io",
@@ -25784,14 +25897,14 @@
       "url": "https://tooldirectory.ai/tools/revenium",
       "visitURL": "https://www.revenium.ai/",
       "description": "Revenium is an AI economics platform that meters and attributes the cost, performance, and ROI of every model call, agent, and tool in real time.",
-      "pricingModel": "Free Trial",
+      "pricingModel": "Freemium",
       "editorScore": 3.2,
       "scoredAt": "2026-12-04",
       "categories": [
         "LLM Observability & Evals",
         "AI Infrastructure"
       ],
-      "updatedAt": "2026-12-04T18:26:05.894Z"
+      "updatedAt": "2026-12-11T14:38:45.850Z"
     },
     {
       "name": "Reverso",
@@ -25805,7 +25918,7 @@
         "Education & Learning",
         "AI Content Writing"
       ],
-      "updatedAt": "2026-12-05T02:33:07.798Z"
+      "updatedAt": "2026-12-13T16:18:56.321Z"
     },
     {
       "name": "Reviewly",
@@ -25847,7 +25960,7 @@
       "updatedAt": "2026-12-04T17:45:12.152Z"
     },
     {
-      "name": "Riff",
+      "name": "Riff (formerly Databutton)",
       "url": "https://tooldirectory.ai/tools/databutton-ai-app-development",
       "visitURL": "https://riff.ai/",
       "description": "AI agent platform for industrial operations, connected to ERPs such as SAP, Dynamics 365 and Infor. Formerly Databutton.",
@@ -25855,9 +25968,9 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Developer Tools"
+        "AI Agents"
       ],
-      "updatedAt": "2026-12-05T23:47:51.786Z"
+      "updatedAt": "2026-12-13T19:14:38.120Z"
     },
     {
       "name": "Riffusion",
@@ -25883,7 +25996,7 @@
       "categories": [
         "AI Content Writing"
       ],
-      "updatedAt": "2026-12-04T17:41:21.304Z"
+      "updatedAt": "2026-12-11T13:32:10.604Z"
     },
     {
       "name": "RikiGPT",
@@ -25922,7 +26035,7 @@
       "categories": [
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T19:09:25.454Z"
+      "updatedAt": "2026-12-08T02:29:48.340Z"
     },
     {
       "name": "Rime AI",
@@ -26042,7 +26155,7 @@
       "categories": [
         "Engineering & Simulation"
       ],
-      "updatedAt": "2026-12-05T21:09:16.599Z"
+      "updatedAt": "2026-12-08T02:30:24.076Z"
     },
     {
       "name": "ROCM",
@@ -26151,20 +26264,7 @@
       "categories": [
         "Gaming & 3D Modeling"
       ],
-      "updatedAt": "2026-12-04T18:19:38.501Z"
-    },
-    {
-      "name": "Roundtable",
-      "url": "https://tooldirectory.ai/tools/roundtable-ai-survey-data-cleaning",
-      "visitURL": "https://poh.org/",
-      "description": "Optimize Survey Data Quality with Roundtable",
-      "pricingModel": "Paid",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Customer Support"
-      ],
-      "updatedAt": "2026-08-07T11:18:25.020Z"
+      "updatedAt": "2026-12-08T02:29:51.906Z"
     },
     {
       "name": "Row Zero",
@@ -26381,9 +26481,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "AI Content Writing"
+        "Sales & RevOps",
+        "Productivity"
       ],
-      "updatedAt": "2026-12-05T23:42:54.274Z"
+      "updatedAt": "2026-12-13T18:51:41.675Z"
     },
     {
       "name": "saasyDB",
@@ -26866,7 +26967,7 @@
       "categories": [
         "Gaming & 3D Modeling"
       ],
-      "updatedAt": "2026-12-04T16:30:27.566Z"
+      "updatedAt": "2026-12-08T02:29:21.614Z"
     },
     {
       "name": "SchoolAI",
@@ -26893,7 +26994,7 @@
       "categories": [
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T17:50:24.536Z"
+      "updatedAt": "2026-12-08T03:03:46.314Z"
     },
     {
       "name": "SciPhi",
@@ -26934,7 +27035,7 @@
       "categories": [
         "Science & Research"
       ],
-      "updatedAt": "2026-12-04T17:46:33.952Z"
+      "updatedAt": "2026-12-08T03:02:17.144Z"
     },
     {
       "name": "Scope",
@@ -27003,7 +27104,7 @@
         "Marketing & SEO",
         "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-04T16:40:43.266Z"
+      "updatedAt": "2026-12-08T03:03:04.733Z"
     },
     {
       "name": "SeaArt AI",
@@ -27083,7 +27184,7 @@
       "categories": [
         "NSFW"
       ],
-      "updatedAt": "2026-12-04T17:11:57.827Z"
+      "updatedAt": "2026-12-08T03:01:06.865Z"
     },
     {
       "name": "Secta",
@@ -27430,9 +27531,10 @@
       "editorScore": 3.4,
       "scoredAt": "2026-12-03",
       "categories": [
-        "Marketing & SEO"
+        "Marketing & SEO",
+        "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-04T12:41:04.446Z"
+      "updatedAt": "2026-12-11T14:50:24.122Z"
     },
     {
       "name": "SEO Content AI",
@@ -27487,19 +27589,6 @@
         "AI SEO Tools"
       ],
       "updatedAt": "2026-12-05T04:12:09.081Z"
-    },
-    {
-      "name": "SEO.app",
-      "url": "https://tooldirectory.ai/tools/seo-app-ai-driven-chatgpt-plugin",
-      "visitURL": "https://seo.app",
-      "description": "AI-driven SEO optimization plugin for ChatGPT.",
-      "pricingModel": "Freemium",
-      "editorScore": null,
-      "scoredAt": null,
-      "categories": [
-        "Marketing & SEO"
-      ],
-      "updatedAt": "2026-11-26T16:49:56.172Z"
     },
     {
       "name": "SEObot",
@@ -27870,7 +27959,7 @@
       "categories": [
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T17:46:38.992Z"
+      "updatedAt": "2026-12-08T02:29:33.064Z"
     },
     {
       "name": "Siit",
@@ -27963,9 +28052,10 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "Customer Support"
+        "Customer Support",
+        "Insurance"
       ],
-      "updatedAt": "2026-11-26T17:02:18.255Z"
+      "updatedAt": "2026-12-11T14:50:19.210Z"
     },
     {
       "name": "Simplified",
@@ -28146,7 +28236,7 @@
       "categories": [
         "Engineering & Simulation"
       ],
-      "updatedAt": "2026-12-05T20:44:56.745Z"
+      "updatedAt": "2026-12-08T03:04:18.319Z"
     },
     {
       "name": "Skyvern",
@@ -28175,7 +28265,7 @@
         "Voice AI",
         "Customer Support"
       ],
-      "updatedAt": "2026-12-04T17:19:33.592Z"
+      "updatedAt": "2026-12-11T13:21:55.033Z"
     },
     {
       "name": "Slashy",
@@ -28196,7 +28286,7 @@
       "url": "https://tooldirectory.ai/tools/sleek-flow",
       "visitURL": "https://sleekflow.io",
       "description": "Omnichannel AI conversation platform unifying WhatsApp, Instagram, Messenger, and live chat. Used by 12,000+ businesses across APAC and Europe.",
-      "pricingModel": "Freemium",
+      "pricingModel": "Free Trial",
       "editorScore": 3.8,
       "scoredAt": "2026-12-04",
       "categories": [
@@ -28204,7 +28294,7 @@
         "Sales & RevOps",
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T17:23:01.726Z"
+      "updatedAt": "2026-12-11T14:40:45.685Z"
     },
     {
       "name": "Slidebean",
@@ -28274,7 +28364,7 @@
       "categories": [
         "HR & Job Search"
       ],
-      "updatedAt": "2026-12-04T18:22:19.122Z"
+      "updatedAt": "2026-12-08T03:03:30.800Z"
     },
     {
       "name": "Smallest.ai",
@@ -28392,11 +28482,11 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
+        "AI Content Writing",
         "Marketing & SEO",
-        "Workflow Automation",
         "E-Commerce"
       ],
-      "updatedAt": "2026-06-19T15:16:28.285Z"
+      "updatedAt": "2026-12-11T14:40:06.718Z"
     },
     {
       "name": "SnapX",
@@ -28517,7 +28607,7 @@
       "categories": [
         "Social Media Management"
       ],
-      "updatedAt": "2026-12-04T12:49:10.884Z"
+      "updatedAt": "2026-12-08T02:28:56.327Z"
     },
     {
       "name": "SocialBu",
@@ -28640,7 +28730,7 @@
         "BI & Analytics",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T02:39:58.664Z"
+      "updatedAt": "2026-12-13T16:20:06.965Z"
     },
     {
       "name": "SoulGen",
@@ -28679,7 +28769,7 @@
       "categories": [
         "Music Creation"
       ],
-      "updatedAt": "2026-12-05T02:40:04.336Z"
+      "updatedAt": "2026-12-08T03:03:00.242Z"
     },
     {
       "name": "Soundry AI",
@@ -28762,7 +28852,7 @@
       "categories": [
         "Conversation Intelligence"
       ],
-      "updatedAt": "2026-12-04T17:30:46.834Z"
+      "updatedAt": "2026-12-08T03:03:21.361Z"
     },
     {
       "name": "Speakeasy",
@@ -28869,7 +28959,7 @@
       "categories": [
         "Video Creation"
       ],
-      "updatedAt": "2026-11-26T16:55:19.143Z"
+      "updatedAt": "2026-12-11T14:38:23.525Z"
     },
     {
       "name": "Spiky",
@@ -29119,7 +29209,7 @@
         "AI SDRs",
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-04T17:11:34.906Z"
+      "updatedAt": "2026-12-10T14:10:33.425Z"
     },
     {
       "name": "Stagehand",
@@ -29134,7 +29224,7 @@
         "MCP Servers",
         "Browser Agents"
       ],
-      "updatedAt": "2026-12-04T15:07:51.283Z"
+      "updatedAt": "2026-12-08T03:05:13.567Z"
     },
     {
       "name": "Stairwell",
@@ -29286,7 +29376,7 @@
       "categories": [
         "Finance & Trading"
       ],
-      "updatedAt": "2026-12-04T16:59:50.643Z"
+      "updatedAt": "2026-12-11T13:21:42.909Z"
     },
     {
       "name": "StockImg.ai",
@@ -29409,7 +29499,7 @@
         "Browser Agents",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-05T02:40:32.205Z"
+      "updatedAt": "2026-12-08T02:30:40.249Z"
     },
     {
       "name": "Streamlit",
@@ -29681,7 +29771,7 @@
       "categories": [
         "Music Creation"
       ],
-      "updatedAt": "2026-12-04T12:43:49.537Z"
+      "updatedAt": "2026-12-13T18:43:28.536Z"
     },
     {
       "name": "Sunoh",
@@ -29701,13 +29791,13 @@
       "url": "https://tooldirectory.ai/tools/super-send-outreach-automation",
       "visitURL": "https://supersend.io/",
       "description": "Super Send automates cold outreach across Email, LinkedIn, and Twitter, streamlining campaigns with features like AI writing and lead enrichment.",
-      "pricingModel": "Paid",
+      "pricingModel": "Free Trial",
       "editorScore": 4,
       "scoredAt": "2026-12-04",
       "categories": [
         "Sales & RevOps"
       ],
-      "updatedAt": "2026-12-05T02:40:43.577Z"
+      "updatedAt": "2026-12-11T13:32:25.883Z"
     },
     {
       "name": "super.AI",
@@ -29881,10 +29971,9 @@
       "editorScore": null,
       "scoredAt": null,
       "categories": [
-        "AI Infrastructure",
-        "Developer Tools"
+        "Security & Governance"
       ],
-      "updatedAt": "2026-12-05T23:42:52.885Z"
+      "updatedAt": "2026-12-13T18:51:12.678Z"
     },
     {
       "name": "Surfe",
@@ -30387,7 +30476,7 @@
         "Finance & Trading",
         "AI Agents"
       ],
-      "updatedAt": "2026-12-04T03:15:55.996Z"
+      "updatedAt": "2026-12-13T16:20:17.445Z"
     },
     {
       "name": "Teable",
@@ -30881,7 +30970,7 @@
       "categories": [
         "Education & Learning"
       ],
-      "updatedAt": "2026-12-04T14:13:28.948Z"
+      "updatedAt": "2026-12-13T16:20:10.914Z"
     },
     {
       "name": "Theator",
@@ -30923,7 +31012,7 @@
         "Education & Learning",
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T13:58:52.547Z"
+      "updatedAt": "2026-12-13T16:20:03.643Z"
     },
     {
       "name": "ThinkDiffusion",
@@ -31169,7 +31258,7 @@
       "categories": [
         "Fitness & Lifestyle"
       ],
-      "updatedAt": "2026-12-04T20:23:26.547Z"
+      "updatedAt": "2026-12-08T02:30:16.620Z"
     },
     {
       "name": "Tonic.ai",
@@ -31280,7 +31369,7 @@
       "categories": [
         "Insurance"
       ],
-      "updatedAt": "2026-12-05T21:09:04.480Z"
+      "updatedAt": "2026-12-08T02:29:13.201Z"
     },
     {
       "name": "Trade Ideas",
@@ -31306,7 +31395,7 @@
       "categories": [
         "E-Commerce"
       ],
-      "updatedAt": "2026-12-04T20:24:46.994Z"
+      "updatedAt": "2026-12-08T03:01:48.639Z"
     },
     {
       "name": "TradeUI",
@@ -31539,7 +31628,7 @@
         "BI & Analytics",
         "E-Commerce"
       ],
-      "updatedAt": "2026-12-05T21:09:32.763Z"
+      "updatedAt": "2026-12-08T03:01:41.907Z"
     },
     {
       "name": "Tripo",
@@ -31676,6 +31765,20 @@
       "updatedAt": "2026-11-19T12:25:34.327Z"
     },
     {
+      "name": "TubeMagic (formerly Morise.ai)",
+      "url": "https://tooldirectory.ai/tools/morise-ai-youtube-content-tools",
+      "visitURL": "https://tubemagic.com/",
+      "description": "An efficient toolbox for YouTube creators, enhancing content creation with AI.",
+      "pricingModel": "Paid",
+      "editorScore": 3.3,
+      "scoredAt": "2026-12-04",
+      "categories": [
+        "Video Creation",
+        "Social Media Management"
+      ],
+      "updatedAt": "2026-12-11T14:41:14.086Z"
+    },
+    {
       "name": "TubeOnAI",
       "url": "https://tooldirectory.ai/tools/tube-on-ai",
       "visitURL": "https://tubeonai.com",
@@ -31770,7 +31873,7 @@
         "No-Code / Low-Code",
         "AI Agents"
       ],
-      "updatedAt": "2026-11-25T20:29:55.189Z"
+      "updatedAt": "2026-12-13T16:18:45.816Z"
     },
     {
       "name": "Turing",
@@ -31972,7 +32075,7 @@
       "categories": [
         "Marketing & SEO"
       ],
-      "updatedAt": "2026-12-04T17:50:02.730Z"
+      "updatedAt": "2026-12-11T14:38:34.874Z"
     },
     {
       "name": "uBrand",
@@ -32099,13 +32202,13 @@
       "url": "https://tooldirectory.ai/tools/unbound-ai-content-image-solutions",
       "visitURL": "https://unboundcontent.ai",
       "description": "AI-powered platform offering tools for content creation, image editing, and personal assistance.",
-      "pricingModel": "Paid",
+      "pricingModel": "Freemium",
       "editorScore": null,
       "scoredAt": null,
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-12-05T02:42:49.794Z"
+      "updatedAt": "2026-12-11T14:38:20.768Z"
     },
     {
       "name": "Unclothy",
@@ -32281,7 +32384,7 @@
         "AI Meeting Notetakers",
         "Productivity"
       ],
-      "updatedAt": "2026-12-05T02:43:01.210Z"
+      "updatedAt": "2026-12-13T16:19:43.269Z"
     },
     {
       "name": "Unitree Robotics",
@@ -32391,7 +32494,7 @@
       "categories": [
         "Video Creation"
       ],
-      "updatedAt": "2026-11-23T09:16:46.945Z"
+      "updatedAt": "2026-12-15T08:35:03.802Z"
     },
     {
       "name": "Upstream",
@@ -32610,7 +32713,7 @@
         "Customer Support",
         "MCP Servers"
       ],
-      "updatedAt": "2026-12-04T12:27:56.541Z"
+      "updatedAt": "2026-12-13T18:44:09.214Z"
     },
     {
       "name": "Vast AI",
@@ -32760,7 +32863,7 @@
         "AI Infrastructure",
         "Developer Tools"
       ],
-      "updatedAt": "2026-12-04T12:37:34.527Z"
+      "updatedAt": "2026-12-13T18:44:40.262Z"
     },
     {
       "name": "Verint",
@@ -33212,7 +33315,7 @@
       "categories": [
         "Real Estate"
       ],
-      "updatedAt": "2026-12-04T17:46:56.842Z"
+      "updatedAt": "2026-12-08T03:01:27.112Z"
     },
     {
       "name": "Viz.ai",
@@ -33513,7 +33616,7 @@
         "Video Creation",
         "AI/ML Models"
       ],
-      "updatedAt": "2026-12-04T03:15:31.487Z"
+      "updatedAt": "2026-12-13T16:19:09.528Z"
     },
     {
       "name": "Wand AI",
@@ -33622,7 +33725,7 @@
       "categories": [
         "Automotive"
       ],
-      "updatedAt": "2026-12-04T20:22:01.686Z"
+      "updatedAt": "2026-12-08T02:29:44.436Z"
     },
     {
       "name": "Waystar",
@@ -33975,7 +34078,7 @@
       "categories": [
         "Productivity"
       ],
-      "updatedAt": "2026-12-04T12:35:06.492Z"
+      "updatedAt": "2026-12-13T18:44:04.663Z"
     },
     {
       "name": "WitnessAI",
@@ -34041,7 +34144,7 @@
       "categories": [
         "Science & Research"
       ],
-      "updatedAt": "2026-12-04T12:32:54.549Z"
+      "updatedAt": "2026-12-08T03:02:34.037Z"
     },
     {
       "name": "WOMBO AI",
@@ -34798,7 +34901,7 @@
         "Developer Tools",
         "Coding Assistants"
       ],
-      "updatedAt": "2026-12-04T12:29:46.865Z"
+      "updatedAt": "2026-12-08T03:00:55.388Z"
     },
     {
       "name": "Zeliq",
@@ -34977,7 +35080,7 @@
       "categories": [
         "Vector DBs & RAG"
       ],
-      "updatedAt": "2026-12-05T21:34:41.837Z"
+      "updatedAt": "2026-12-08T03:04:27.135Z"
     },
     {
       "name": "ZipTie",
@@ -34991,7 +35094,7 @@
         "Marketing & SEO",
         "AI SEO Tools"
       ],
-      "updatedAt": "2026-12-04T17:25:04.922Z"
+      "updatedAt": "2026-12-08T03:03:12.934Z"
     },
     {
       "name": "Zo Computer",
