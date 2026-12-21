@@ -33,19 +33,19 @@ Each file comes as CSV and JSON in [`data/`](data/).
 ## Current numbers
 
 <!-- stats:start -->
-As of 2026-12-15:
+As of 2026-12-21:
 
 | Table | Rows |
 | --- | --: |
-| AI tools (`data/ai-tools.*`) | 2,584 |
+| AI tools (`data/ai-tools.*`) | 2,583 |
 | Tools with an Editor's Score | 1,795 |
-| Graveyard entries (`data/ai-graveyard.*`) | 458 |
+| Graveyard entries (`data/ai-graveyard.*`) | 467 |
 | Graveyard: shut down | 207 |
-| Graveyard: acquired | 251 |
+| Graveyard: acquired | 260 |
 
-Pricing model across the catalogue: Paid 1,395, Freemium 843, Free Trial 211, Free 135.
+Pricing model across the catalogue: Paid 1,395, Freemium 842, Free Trial 211, Free 135.
 
-Graveyard entries by year of shutdown or acquisition: 2026: 193, 2025: 148, 2024: 74, 2023: 26.
+Graveyard entries by year of shutdown or acquisition: 2026: 202, 2025: 148, 2024: 74, 2023: 26.
 <!-- stats:end -->
 
 ## How the data is made

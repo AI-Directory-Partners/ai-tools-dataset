@@ -3,8 +3,8 @@
   "sourceUrl": "https://tooldirectory.ai/feed/graveyard.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-15T07:18:33.750Z",
-  "count": 458,
+  "feedGeneratedAt": "2026-12-21T20:35:06.194Z",
+  "count": 467,
   "tools": [
     {
       "name": "3DFY.ai",
@@ -75,6 +75,20 @@
         "BI & Analytics"
       ],
       "note": "Acquired by Uniphore in December 2024 for ~$145M. Rebranded as 'CDP Agent' as part of Uniphore's conversational AI platform."
+    },
+    {
+      "name": "Ada",
+      "url": "https://tooldirectory.ai/tools/ada-ai-customer-service-automation",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-11-04",
+      "acquiredBy": "Dialpad",
+      "acquirerURL": "https://www.dialpad.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Customer Support"
+      ],
+      "note": "Still operating. Ada, the AI customer service company, agreed to combine with Dialpad in a deal announced on November 4, 2026. The two companies call it joining forces; Dialpad's law firm, Gunderson Dettmer, describes it as Dialpad's agreement to acquire Ada. Under the deal, Dialpad CEO Craig Walker leads the combined company and Ada CEO Mike Murchison becomes Chief AI Officer. The companies said Ada's customers keep their contracts, pricing and support, and did not disclose financial terms."
     },
     {
       "name": "Adcreative.ai",
@@ -327,21 +341,6 @@
       "note": "Fairly AI acquired anch.AI in June 2025 and merged both companies into Asenion, a combined AI governance, risk and compliance platform. The Stockholm team's ethical-AI assessment framework continues inside Asenion, but the anch.AI brand and standalone product were retired; anch.ai now redirects to asenion.ai."
     },
     {
-      "name": "Anyscale",
-      "url": "https://tooldirectory.ai/tools/anyscale-scalable-compute-ai-python",
-      "status": "acquired",
-      "cause": "acquisition",
-      "deceasedAt": "2026-07-30",
-      "acquiredBy": "Nscale",
-      "acquirerURL": "https://www.nscale.com",
-      "lastKnownPricing": "Usage-based platform pricing; new accounts get $100 in free credit.",
-      "categories": [
-        "AI Infrastructure",
-        "LLM Gateways & Serving"
-      ],
-      "note": "Still operating. Nscale, the UK AI cloud provider, announced a definitive agreement to acquire Anyscale, the company founded by the creators of Ray, on July 30, 2026. Bloomberg reported the price at about $1.65 billion. The deal is expected to close in the second half of 2026. Anyscale will keep its brand and serve existing customers, and its roughly 200 staff will join Nscale."
-    },
-    {
       "name": "Anysphere",
       "url": "https://tooldirectory.ai/tools/anysphere",
       "status": "acquired",
@@ -468,6 +467,21 @@
         "Automotive"
       ],
       "note": "Argo AI was the autonomous driving software company that Ford and VW jointly invested ~$7B in across six years. Founded in 2016 by Bryan Salesky (ex-Google) and Peter Rander (ex-Uber ATG), Argo developed Level 4 tech and ran robotaxi pilots in Pittsburgh, Miami, and Austin. Ford and VW jointly pulled funding in October 2022, citing that the timeline to commercial Level 4 exceeded their planning windows. Ford spun up Latitude AI internally to absorb some Argo talent and refocus on Level 2/3 driver-assistance for production vehicles."
+    },
+    {
+      "name": "Arize AI",
+      "url": "https://tooldirectory.ai/tools/arizeai-ml-observability-platform",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-08-13",
+      "acquiredBy": "Dynatrace",
+      "acquirerURL": "https://www.dynatrace.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "AI Infrastructure",
+        "LLM Observability & Evals"
+      ],
+      "note": "Still operating. Arize AI, the AI observability and evaluation platform, was bought by Dynatrace. Dynatrace announced a definitive agreement to acquire Arize on August 13, 2026 and said on October 1, 2026 that the purchase had closed. Dynatrace says Arize will keep supporting its open-source Phoenix platform and its enterprise AX platform, with Arize features moving into Dynatrace over time. arize.com still sells both under the Arize name."
     },
     {
       "name": "Artifact",
@@ -1158,6 +1172,21 @@
       "note": "Chatty Butler offered expert AI assistants for specific tasks and workflows. It was sunset on January 1, 2026, and its homepage now thanks users for being part of the journey."
     },
     {
+      "name": "Cherre",
+      "url": "https://tooldirectory.ai/tools/cherre",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-07-14",
+      "acquiredBy": "RealPage",
+      "acquirerURL": "https://www.realpage.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Real Estate",
+        "Finance & Trading"
+      ],
+      "note": "Still operating. Cherre, the real estate data and AI platform, was bought by RealPage, which announced on July 14, 2026 that it had completed the acquisition. Terms were not disclosed. RealPage says Cherre will remain an open hub that any application or data vendor can connect to. cherre.com still offers the platform under the Cherre name."
+    },
+    {
       "name": "Chroma",
       "url": "https://tooldirectory.ai/tools/chroma-ai-embedding-database",
       "status": "acquired",
@@ -1200,6 +1229,21 @@
         "AI Infrastructure"
       ],
       "note": "Still operating. Cleanlab, the MIT-born company known for detecting label errors and hallucinations in AI data, was acquired by Handshake, announced in a letter from its CEO on January 28, 2026. The team now leads Handshake AI's work on high-quality training data, while cleanlab.ai still offers its hallucination detection product."
+    },
+    {
+      "name": "Cline",
+      "url": "https://tooldirectory.ai/tools/cline",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-12-16",
+      "acquiredBy": "Replit",
+      "acquirerURL": "https://replit.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Productivity",
+        "Coding Assistants"
+      ],
+      "note": "Still operating. Cline, the open-source AI coding agent, was bought by Replit, which announced the deal on December 16, 2026; the Cline team joined Replit. The open-source agent stays available under the Apache 2.0 licence, and its VS Code extension was updated on the day of the deal. Cline's hosted service is winding down: new sign-ups closed on December 16, 2026, and Cline Credits and ClinePass are scheduled to stop on January 15, 2027."
     },
     {
       "name": "Clipdrop",
@@ -2615,6 +2659,20 @@
       "note": "Acquired by NVIDIA in March 2025; the Gretel team and synthetic-data tech were folded into NVIDIA and ship as NeMo Data Designer."
     },
     {
+      "name": "Griptape",
+      "url": "https://tooldirectory.ai/tools/griptape-ai-framework",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-02-18",
+      "acquiredBy": "Foundry",
+      "acquirerURL": "https://www.foundry.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Developer Tools"
+      ],
+      "note": "Still operating. Griptape, the AI orchestration framework and engine, was bought by Foundry, the maker of the Nuke compositing software, which announced on February 18, 2026 that it had completed the acquisition. Foundry said it will keep developing Griptape for VFX and animation pipelines, and the Griptape Framework and Engine remain open source under Apache 2.0. griptape.ai is still live and now refers to the product as Foundry Griptape."
+    },
+    {
       "name": "Grok Build (formerly Cursor)",
       "url": "https://tooldirectory.ai/tools/cursor",
       "status": "acquired",
@@ -2753,14 +2811,14 @@
       "status": "acquired",
       "cause": "acquisition",
       "deceasedAt": "2026-03-03",
-      "acquiredBy": "Mintlify",
-      "acquirerURL": "https://www.mintlify.com",
+      "acquiredBy": "Experiential Labs",
+      "acquirerURL": "https://www.experientiallabs.ai/",
       "lastKnownPricing": "Hobby free (10,000 requests); Pro $79/month; Team $799/month; Enterprise by quote; usage-based overages (helicone.ai/pricing, September 2026).",
       "categories": [
         "Developer Tools",
         "LLM Observability & Evals"
       ],
-      "note": "Still operating. Mintlify acquired Helicone, the open-source LLM observability platform and AI gateway, in a deal announced on March 3, 2026; terms were undisclosed. Founders Justin Torre and Cole Gottdank joined Mintlify. Helicone stays live in maintenance mode, with security updates, new model support and bug fixes still shipping, and paid plans still on sale."
+      "note": "Still operating. Helicone, the open-source LLM observability platform and AI gateway, has changed hands twice. Mintlify announced it was acquiring Helicone on March 3, 2026 and kept it in maintenance mode. Experiential Labs then said on December 4, 2026 that it had acquired Helicone and is migrating it onto its own infrastructure, with users keeping their base URLs, keys, SDKs and headers. helicone.ai still runs and its paid plans are still on sale."
     },
     {
       "name": "HeyPurple",
@@ -2781,7 +2839,7 @@
       "url": "https://tooldirectory.ai/tools/highspot-sales-enablement-platform",
       "status": "acquired",
       "cause": "acquisition",
-      "deceasedAt": "2026-02-01",
+      "deceasedAt": "2026-02-12",
       "acquiredBy": "Seismic",
       "acquirerURL": "https://seismic.com",
       "lastKnownPricing": null,
@@ -2803,6 +2861,22 @@
         "Productivity"
       ],
       "note": "Humane was the wearable AI assistant company founded in 2018 by ex-Apple designers Imran Chaudhri and Bethany Bongiorno. The AI Pin launched in November 2023 to massive hype at $699 plus a $24/month subscription, but reviews panned it as slow and unreliable, with battery and heat issues. By 2024 returns exceeded new sales. HP acquired the IP and team for $116M in February 2025 — far below the $230M+ raised. The AI Pin was discontinued and customer servers shut down. Humane became the canonical example of AI hardware that shipped before the tech was ready."
+    },
+    {
+      "name": "HumanLayer",
+      "url": "https://tooldirectory.ai/tools/humanlayer",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-11-04",
+      "acquiredBy": "Factory",
+      "acquirerURL": "https://factory.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Developer Tools",
+        "AI Agents",
+        "Coding Assistants"
+      ],
+      "note": "Still operating. HumanLayer, the multiplayer coding agent workspace, was bought by Factory. Both companies announced on November 4, 2026 that HumanLayer is joining Factory, and Factory's post calls it an acquisition. HumanLayer promised its hosted platform for a transition period of at least 30 days and is open-sourcing the product; no end date for the hosted service has been announced. The site, cloud app, desktop download and Apache 2.0 code were all still available on December 19, 2026."
     },
     {
       "name": "Humanlinker",
@@ -3046,6 +3120,20 @@
       "note": "Real-time data+AI cloud for fast, lean, and easy data analytics. The site is no longer reachable as of our last health check; we've marked the tool as discontinued."
     },
     {
+      "name": "Jenni AI",
+      "url": "https://tooldirectory.ai/tools/jenni-ai-academic-writing-assistant",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-10-29",
+      "acquiredBy": "Digital Science",
+      "acquirerURL": "https://www.digital-science.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "AI Content Writing"
+      ],
+      "note": "Still operating. Jenni AI, the academic writing assistant, was bought by Digital Science, which announced the acquisition on October 29, 2026. Digital Science says Jenni continues as a standalone product under its own name, with the same team, pricing and subscription plans, and plans to connect it to its Dimensions research database. jenni.ai still sells the product."
+    },
+    {
       "name": "Jibo",
       "url": "https://tooldirectory.ai/tools/jibo-social-robot",
       "status": "shutdown",
@@ -3234,6 +3322,20 @@
       "note": "Still operating. Langfuse, the open-source platform for tracing, evaluating and monitoring LLM applications, was acquired by ClickHouse, announced on January 16, 2026 alongside ClickHouse's $400 million funding round. The Langfuse team joined ClickHouse and keeps building the product: the core stays MIT-licensed and Langfuse Cloud keeps running."
     },
     {
+      "name": "Lavender",
+      "url": "https://tooldirectory.ai/tools/lavender-ai-sales-email-coach",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-12-10",
+      "acquiredBy": "ZoomInfo",
+      "acquirerURL": "https://www.zoominfo.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Sales & RevOps"
+      ],
+      "note": "Still operating. Lavender, the AI sales email coach, was bought by ZoomInfo, which announced the acquisition on December 10, 2026. ZoomInfo says Lavender will not be sold as a separate product and its email intelligence will power ZoomInfo's GTM One and GTM.ai. Lavender's own site says the email coach is scheduled to retire at the end of 2026."
+    },
+    {
       "name": "Layla",
       "url": "https://tooldirectory.ai/tools/layla",
       "status": "acquired",
@@ -3348,7 +3450,7 @@
       "acquirerURL": "https://www.timeforge.com/",
       "lastKnownPricing": null,
       "categories": [
-        "Workflow Automation"
+        "BI & Analytics"
       ],
       "note": "Still operating. Lineup.ai, the AI sales and demand forecasting tool for restaurants, became part of labor management company TimeForge in August 2024. TimeForge said it would keep Lineup available to current and new users, and the product still runs as part of the TimeForge suite."
     },
@@ -4312,6 +4414,22 @@
         "AI Agents"
       ],
       "note": "Operator was OpenAI’s first computer-use agent — a research preview that could click, type, and browse on your behalf. Launched to Pro users in January 2025, it lasted seven months as a standalone product before OpenAI folded it into ChatGPT Agent on August 31, 2025. Less a death than a promotion: its capabilities became the agent layer inside ChatGPT itself."
+    },
+    {
+      "name": "Openlayer",
+      "url": "https://tooldirectory.ai/tools/openlayer",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-12-09",
+      "acquiredBy": "LogicMonitor",
+      "acquirerURL": "https://www.logicmonitor.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "AI/ML Models",
+        "AI Infrastructure",
+        "LLM Observability & Evals"
+      ],
+      "note": "Still operating. Openlayer, the AI evaluation, observability and governance platform, was bought by LogicMonitor. LogicMonitor announced on December 9, 2026 that it had completed the purchase, which closed on December 4, 2026, and plans to connect Openlayer's evaluations, observability and AI gateway with its own monitoring platform. Openlayer's site, pricing, docs and sign-in still work, and its homepage now carries the LogicMonitor announcement."
     },
     {
       "name": "OpenPipe",
@@ -5352,6 +5470,21 @@
         "Healthcare"
       ],
       "note": "ScienceIO, a startup that turned unstructured healthcare text into structured data with language models, was acquired by Veradigm, which completed the deal on March 4, 2024. The science.io website now redirects to Veradigm's press release, and ScienceIO is no longer offered as a standalone product."
+    },
+    {
+      "name": "Scrunch AI",
+      "url": "https://tooldirectory.ai/tools/scrunch-ai",
+      "status": "acquired",
+      "cause": "acquisition",
+      "deceasedAt": "2026-06-03",
+      "acquiredBy": "Sitecore",
+      "acquirerURL": "https://www.sitecore.com/",
+      "lastKnownPricing": null,
+      "categories": [
+        "Marketing & SEO",
+        "AI SEO Tools"
+      ],
+      "note": "Still operating. Scrunch, the AI search visibility platform, was bought by Sitecore, which announced the acquisition on June 3, 2026. Sitecore did not disclose a price. Sitecore's marketing chief told TechTarget that existing customers can keep using Scrunch as a standalone product, with its features to be built into Sitecore over time. scrunch.com still sells the product under the Scrunch name."
     },
     {
       "name": "Seam AI",
