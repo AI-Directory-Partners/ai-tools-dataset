@@ -3,7 +3,7 @@
   "sourceUrl": "https://tooldirectory.ai/feed/graveyard.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "ToolDirectory.ai (https://tooldirectory.ai)",
-  "feedGeneratedAt": "2026-12-21T20:35:06.194Z",
+  "feedGeneratedAt": "2026-12-28T23:05:54.321Z",
   "count": 467,
   "tools": [
     {
@@ -1325,6 +1325,7 @@
       "acquirerURL": "https://www.superhuman.com",
       "lastKnownPricing": null,
       "categories": [
+        "Productivity",
         "Workflow Automation"
       ],
       "note": "Grammarly announced its acquisition of Coda on 17 December 2024, with Coda co-founder Shishir Mehrotra becoming CEO of the combined company. Coda continues to ship, but under a new name: the parent renamed itself Superhuman in October 2025, and on 8 July 2026 Coda became Superhuman Docs within that suite."
@@ -1415,7 +1416,7 @@
         "Sales & RevOps",
         "Marketing & SEO"
       ],
-      "note": "Common Room built the signal-based GTM platform — Person360 unified GitHub, Slack, Discord, X, and product signals into one buyer view for dev-tool and OSS go-to-market, used by teams at Atlassian, Notion, and Snowflake. On July 2, 2026 Zoom announced a definitive agreement to acquire the company as the buyer-intelligence layer of Zoom Revenue Accelerator. The product is still operating while the deal closes."
+      "note": "Still operating. Common Room built the signal-based GTM platform. Person360 unified GitHub, Slack, Discord, X, and product signals into one buyer view for dev-tool and OSS go-to-market, used by teams at Atlassian, Notion, and Snowflake. On July 2, 2026 Zoom announced a definitive agreement to acquire the company as the buyer-intelligence layer of Zoom Revenue Accelerator. Zoom says the deal has since closed, and the product is still operating."
     },
     {
       "name": "Composer",
@@ -2846,7 +2847,7 @@
       "categories": [
         "Sales & RevOps"
       ],
-      "note": "Still operating. Seismic acquired Highspot in February 2026, creating the largest sales enablement platform in the market at a combined valuation of roughly $6 billion. Highspot continues to ship as a distinct product brand under the Seismic umbrella, with its agentic GTM execution features intact."
+      "note": "Still operating. Seismic and Highspot announced a definitive agreement to merge on February 12, 2026 and completed the merger on August 18, 2026. The combined company operates under the Seismic name, and Highspot continues as Highspot by Seismic."
     },
     {
       "name": "Humane",
@@ -2876,7 +2877,7 @@
         "AI Agents",
         "Coding Assistants"
       ],
-      "note": "Still operating. HumanLayer, the multiplayer coding agent workspace, was bought by Factory. Both companies announced on November 4, 2026 that HumanLayer is joining Factory, and Factory's post calls it an acquisition. HumanLayer promised its hosted platform for a transition period of at least 30 days and is open-sourcing the product; no end date for the hosted service has been announced. The site, cloud app, desktop download and Apache 2.0 code were all still available on December 19, 2026."
+      "note": "Still operating. HumanLayer, the multiplayer coding agent workspace, was bought by Factory, announced on November 4, 2026. HumanLayer's hosted web app, API and desktop sync have since been shut down; the company had scheduled the stop for December 4, 2026. The product stays open source under Apache 2.0 and teams can run it themselves, though its founders say they are not developing it full time."
     },
     {
       "name": "Humanlinker",
@@ -2933,7 +2934,7 @@
         "Developer Tools",
         "Insurance"
       ],
-      "note": "Still operating. hyperexponential, the London company whose hx platform gives commercial insurers AI-native pricing and underwriting, agreed on October 27, 2026 to be acquired by Guidewire for $1.7 billion in cash plus up to $400 million in earn-outs. The deal is expected to close in Guidewire's fiscal 2027."
+      "note": "Still operating. hyperexponential, the London company whose hx platform gives commercial insurers AI-native pricing and underwriting, agreed on October 27, 2026 to be acquired by Guidewire for $1.7 billion in cash plus up to $400 million in earn-outs. Guidewire announced on December 16, 2026 that it had completed the purchase."
     },
     {
       "name": "Hyperficient",
@@ -3089,7 +3090,7 @@
         "AI Agents",
         "MCP Servers"
       ],
-      "note": "Fin is the AI customer-service agent built by Intercom, which renamed itself Fin as the agent became its flagship — resolving roughly three-quarters of support volume end-to-end across chat, email, WhatsApp, SMS, phone and Slack. On June 15, 2026 Salesforce announced a ~$3.6 billion agreement to acquire the company and fold Fin into Agentforce. The product is still operating, with the deal expected to close in Salesforce’s fiscal Q4 2027."
+      "note": "Still operating. Fin is the AI customer-service agent built by Intercom, which renamed itself Fin as the agent became its flagship, resolving roughly three-quarters of support volume end-to-end across chat, email, WhatsApp, SMS, phone and Slack. On June 15, 2026 Salesforce announced a ~$3.6 billion agreement to acquire the company and fold Fin into Agentforce. Salesforce announced on September 10, 2026 that it had completed the purchase, and the product is still operating."
     },
     {
       "name": "Iodine Software",
@@ -3394,7 +3395,7 @@
         "Voice AI",
         "AI Agents"
       ],
-      "note": "Still operating. Level AI, the generative AI platform for contact-center quality assurance and agent assist, agreed on November 5, 2026 to be acquired by Five9 for about $325 million in cash. Five9 plans to offer Level AI's applications through its CX Marketplace and inside its Genius CX Platform, and the product remains available at thelevel.ai while the deal closes."
+      "note": "Still operating. Level AI, the generative AI platform for contact-center quality assurance and agent assist, agreed on November 5, 2026 to be acquired by Five9 for about $325 million in cash. Five9 plans to offer Level AI's applications through its CX Marketplace and inside its Genius CX Platform, and the product remains available at thelevel.ai. Five9 announced on November 24, 2026 that it had completed the purchase."
     },
     {
       "name": "Lex Machina",
@@ -3482,7 +3483,7 @@
       "categories": [
         "Customer Support"
       ],
-      "note": "SoundHound AI agreed to acquire LivePerson in a deal announced on 21 April 2026, valuing LivePerson at roughly $3.33 per share in SoundHound stock. Shareholders vote on 20 August 2026 and the transaction is expected to close in the second half of 2026, after which LivePerson will be delisted from Nasdaq. The platform continues to ship. The deal follows several years of customer attrition and revenue decline that made a standalone turnaround difficult."
+      "note": "Still operating. SoundHound AI announced an agreement to acquire LivePerson on April 21, 2026, valuing it at roughly $3.33 per share in SoundHound stock, and completed the purchase on September 4, 2026. LivePerson's platform continues to ship. The deal followed several years of customer attrition and revenue decline that made a standalone turnaround difficult."
     },
     {
       "name": "LLM Browser",
@@ -3761,7 +3762,7 @@
         "Voice AI",
         "Customer Support"
       ],
-      "note": "Still operating. Marr Labs, which builds compliant AI voice agents for regulated industries, was acquired by payments company PayNearMe, announced on September 9, 2026. PayNearMe is using Marr Labs to add AI across the payment experience, and Marr Labs' product remains available."
+      "note": "Still operating. Marr Labs builds compliant AI voice agents for regulated industries. On September 9, 2026 payments company PayNearMe announced it had acquired Marr Labs' technology assets and hired its key employees. marrlabs.com still markets the product and says the team is now part of PayNearMe."
     },
     {
       "name": "Meero",
@@ -6088,7 +6089,7 @@
         "AI Art & Image Creation",
         "Video Creation"
       ],
-      "note": "Topaz Labs built a suite of AI image and video enhancement apps — Topaz Photo, Topaz Video, Gigapixel, Astra and Bloom — beloved by photographers and editors for upscaling, denoising and sharpening. On June 25, 2026 Adobe announced an agreement to acquire the company, planning to fold its on-device enhancement models into Firefly and Creative Cloud. The standalone apps keep running, with CEO Eric Yang staying on, while the deal closes in the second half of 2026."
+      "note": "Still operating. Topaz Labs built a suite of AI image and video enhancement apps (Topaz Photo, Topaz Video, Gigapixel, Astra and Bloom) beloved by photographers and editors for upscaling, denoising and sharpening. On June 25, 2026 Adobe announced an agreement to acquire the company, planning to fold its on-device enhancement models into Firefly and Creative Cloud. Adobe completed the purchase on September 23, 2026, and the standalone apps keep running."
     },
     {
       "name": "Topaz Photo AI",
@@ -6625,7 +6626,7 @@
         "AI Art & Image Creation",
         "Gaming & 3D Modeling"
       ],
-      "note": "Still operating. World Labs, Fei-Fei Li's spatial-intelligence company, signed a definitive agreement on September 28, 2026 to be acquired by AMD in an all-stock deal worth about $8.2 billion, with Li set to become AMD's chief scientist. The deal is expected to close by the end of 2026. Its first product, the Marble 3D world generator, no longer takes new accounts and is scheduled to be discontinued on January 8, 2027; World Labs' newer Atlas world model remains available."
+      "note": "Still operating. World Labs, Fei-Fei Li's spatial-intelligence company, signed a definitive agreement on September 28, 2026 to be acquired by AMD in an all-stock deal worth about $8.2 billion. AMD announced on November 16, 2026 that it had completed the purchase, and Li is now AMD's chief scientist. Its first product, the Marble 3D world generator, no longer takes new accounts and is scheduled to be discontinued on January 8, 2027; World Labs' newer Atlas world model remains available."
     },
     {
       "name": "Wraith Scribe",
